@@ -1,0 +1,1278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PadmaBodh — Ancient Wisdom. Intelligent Guidance.</title>
+<meta name="description" content="PadmaBodh: Vedic wisdom, daily Sadhana, Jaap mala, scripture study, Panchanga and Hanumat — by PadmaBodh.">
+<meta name="theme-color" content="#FAF5E8">
+<link rel="icon" href="assets/images/img-01-743763a565.webp">
+<link rel="stylesheet" href="styles/main.css">
+<style>
+:root{--accent:#9A5618}
+.hero .hero-logo{width:min(170px,44vw)}
+.hero .subbrand{margin-top:22px}
+.mala .bead:not(.lit):not(.guru){fill:#F1E6CC;stroke:#A9854B;stroke-width:1}
+.mala .bead.lit{fill:#8b4a22}
+.stage:has(>.phone){flex-direction:column;align-items:center}
+.stage:has(>.phone)::after{content:"App preview";margin-top:10px;font-size:13px;color:var(--muted)}
+footer a{display:inline-block;padding:11px 4px}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/images/img-01-743763a565.webp" alt="PadmaBodh round logo"><b>PadmaBodh</b></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#pillars">Explore</a>
+      <a href="#sadhana">Sadhana</a>
+      <a href="#jaap">Jaap</a>
+      <a href="#wisdom">Wisdom</a>
+      <a href="#panchanga">Panchanga</a>
+      <a href="#dishabodh">DishaBodh</a>
+      <a href="#hanumat">Hanumat</a>
+    </nav>
+    <div class="top-actions">
+      <a class="btn btn-gold btn-sm" href="https://padmabodh.vercel.app/app">Open app</a>
+      <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menuPanel" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="menu-panel" id="menuPanel" aria-label="Sections menu" hidden>
+    <a href="#pillars">Explore <span class="hi" lang="hi">अवलोकन</span></a>
+    <a href="#sadhana">Sadhana <span class="hi" lang="hi">साधना</span></a>
+    <a href="#jaap">Jaap <span class="hi" lang="hi">जप माला</span></a>
+    <a href="#wisdom">Wisdom <span class="hi" lang="hi">ज्ञान एवं शास्त्र</span></a>
+    <a href="#reading-room">Reading Room <span class="hi" lang="hi">स्वाध्याय</span></a>
+    <a href="#panchanga">Panchanga <span class="hi" lang="hi">पंचांग</span></a>
+    <a href="#dishabodh">DishaBodh <span class="hi" lang="hi">दिशाबोध</span></a>
+    <a href="#hanumat">Hanumat <span class="hi" lang="hi">हनुमत्</span></a>
+    <a href="#vedavani">VedaVani <span class="hi" lang="hi">वेदवाणी</span></a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hx" aria-labelledby="hx-title">
+  <p class="hx-verse" lang="sa">॥ योगः कर्मसु कौशलम् ॥<small lang="en">Bhagavad Gita 2.50</small></p>
+  <h1 id="hx-title">Ancient Wisdom.<br>Intelligent Guidance.</h1>
+  <p class="hx-sub" lang="hi">ज्ञान से आत्मबोध तक</p>
+  <button type="button" class="hx-mala" aria-label="Chant Ram: count one repetition">
+    <svg viewBox="0 0 300 300" aria-hidden="true"></svg>
+    <span class="hx-mid"><b lang="hi">राम</b><span class="hx-n" aria-live="polite">Tap to chant</span></span>
+  </button>
+  <p class="hx-note">Your daily Sadhana, Jaap, scripture and Panchanga in one quiet place.</p>
+  <div class="hx-cta"><a class="btn btn-night" href="https://padmabodh.vercel.app/app">Begin your practice</a><a class="hx-more" href="#pillars">See what’s inside</a></div>
+</section>
+<style>
+.hx{min-height:calc(100vh - 62px);min-height:calc(100svh - 62px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:28px 18px 36px;color:var(--ntext);background:radial-gradient(75% 45% at 50% 56%,#4a3550 0,#1d1833 55%,#100E24 100%)}
+.hx p{margin:0}
+.hx-verse{font-family:var(--sk);font-size:clamp(22px,4vw,34px);color:var(--ngold)}
+.hx-verse small{display:block;font:13px var(--ui);color:var(--nmuted)}
+.hx h1{font-family:var(--display);font-weight:600;font-size:clamp(40px,8vw,76px);line-height:1;margin:18px 0 0;color:#FFF6E2}
+.hx .hx-sub{font-family:var(--sans-deva);font-size:clamp(17px,2.6vw,24px);color:var(--naccent);margin-top:10px}
+.hx-mala{position:relative;width:min(82vw,40svh,480px);min-width:240px;aspect-ratio:1;margin:18px 0;padding:0;border:0;background:none;color:inherit;border-radius:50%;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.hx-mala:focus-visible{outline:2px solid var(--ngold);outline-offset:4px}
+.hx-mala svg{position:absolute;inset:0;width:100%;height:100%}
+.hx-mala circle{fill:#5b4a55;transition:fill .25s}
+.hx-mala circle.on{fill:#F0CF86}
+.hx-mid{position:absolute;inset:14%;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle,rgba(229,189,104,.2),transparent 70%)}
+.hx-mid b{font:400 clamp(58px,11vw,104px)/1.3 var(--sk);color:#FFE7AE}
+.hx-n{font-size:15px;color:var(--nmuted)}
+.hx-mala:active .hx-mid b{transform:scale(.94)}
+.hx .hx-note{max-width:34ch;font-size:clamp(16px,2.2vw,20px);color:var(--nmuted)}
+.hx-cta{display:flex;flex-direction:column;align-items:center;gap:6px;margin-top:18px}
+.hx-cta .btn{min-height:52px;padding:0 34px;font-size:17px}
+.hx-more{color:var(--ngold);padding:10px}
+</style>
+<script>
+(function(){
+  var m=document.querySelector('.hx-mala'),v=m.querySelector('svg'),out=m.querySelector('.hx-n'),n=0,beads=[];
+  for(var i=0;i<108;i++){var c=document.createElementNS('http://www.w3.org/2000/svg','circle'),t=i/108*2*Math.PI-Math.PI/2;
+    c.setAttribute('cx',150+142*Math.cos(t));c.setAttribute('cy',150+142*Math.sin(t));c.setAttribute('r',3.6);v.appendChild(c);beads.push(c)}
+  m.addEventListener('click',function(){
+    if(n===108){n=0;beads.forEach(function(b){b.classList.remove('on')})}
+    beads[n++].classList.add('on'); out.textContent=n===108?'One mala complete':n+' of 108';
+    if(navigator.vibrate) navigator.vibrate(12);
+  });
+})();
+</script>
+
+<section class="sec" id="pillars">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow"><span class="eb-en">For every devotee</span> <span class="eb-hi"><span class="eb-dot" aria-hidden="true">·</span> <span class="hi" lang="hi">हर साधक के लिए</span></span></p>
+      <h2 class="title">Four pillars of daily practice<span class="hi" lang="hi">नित्य साधना के चार आधार</span></h2>
+      <div class="divider">✦</div>
+      <p>Begin with one small practice, and return to it each day.</p>
+    </div>
+    <div class="pillars">
+      <a class="pillar rv" href="#sadhana"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></span><h3>Sadhana</h3><div class="dh" lang="hi">साधना</div><p>A daily routine shaped around your mood, time and morning or evening.</p></a>
+      <a class="pillar rv" href="#jaap"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="8.5" stroke-dasharray="1.6 2.4"/><circle cx="12" cy="12" r="4.5"/></svg></span><h3>Jaap</h3><div class="dh" lang="hi">जप माला</div><p>Count Naam and Mantra on a mala of 108, with goals, Sankalpa and history.</p></a>
+      <a class="pillar rv" href="#wisdom"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M12 6c-2-1.6-4.6-2-8-2v14c3.4 0 6 .4 8 2 2-1.6 4.6-2 8-2V4c-3.4 0-6 .4-8 2z"/><path d="M12 6v14"/></svg></span><h3>Wisdom</h3><div class="dh" lang="hi">ज्ञान एवं शास्त्र</div><p>Search, read and compare verses across nine sacred collections.</p></a>
+      <a class="pillar rv" href="#panchanga"><span class="ico ico-sunmoon"><img src="assets/images/img-04-deab24d935.webp" alt="" width="52" height="52"></span><h3>Panchanga</h3><div class="dh" lang="hi">पंचांग</div><p>Tithi, Nakshatra, Yoga, Karana, Rahu Kaal and Abhijit for your city.</p></a>
+      <a class="pillar pillar-db rv" href="#dishabodh"><span class="db-picon" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="20" cy="20" r="16"/><circle cx="20" cy="20" r="12.5" opacity=".5"/><path d="M20 6l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" stroke-linejoin="round"/><circle cx="20" cy="20" r="1.5"/></svg></span><span class="db-ptext"><h3>DishaBodh <span class="hi" lang="hi">दिशाबोध</span> <span class="soon">Coming soon</span></h3><p>Vastu Compass by PadmaBodh — get to know the eight directions of Vastu.</p></span><span class="db-go" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="sadhana" style="padding-top:20px">
+  <div class="wrap">
+    <div class="feature rv">
+      <div class="f-copy">
+        <p class="eyebrow"><span class="eb-en">Daily practice</span> <span class="eb-hi"><span class="eb-dot" aria-hidden="true">·</span> <span class="hi" lang="hi">दैनिक अभ्यास</span></span></p>
+        <h3>Sadhana<span class="hi" lang="hi">साधना</span></h3>
+        <p class="intro">Tell PadmaBodh how you feel and how much time you have. It suggests a calm routine of breath, Jaap and meditation, and keeps your progress.
+          <span class="hi" lang="hi">अपना मन और समय बताइए — श्वास, जप और ध्यान का सहज क्रम तैयार हो जाता है।</span></p>
+        <ul class="flist">
+          <li><b>My routine:</b> mood (Overthinking, Restless, Grateful, Seeking clarity), morning or evening, and 5, 10, 15 or 20 minutes.</li>
+          <li><b>Timed steps</b> move forward on their own; tap during Jaap to count.</li>
+          <li><b>Breath practices:</b> Gentle breath, Even breath, Box breathing and 4–7–8 breath.</li>
+          <li><b>Meditation:</b> Shanti Dhyana, Gratitude and Silent meditation with gentle on-screen cues.</li>
+          <li><b>Daily practice tracker:</b> Gita reading, Meditation, Japa mala, Breathing and Evening peace.</li>
+          <li><b>Progress</b> for the last seven days, day streak, and a dim <b>Focus</b> mode.</li>
+        </ul>
+      </div>
+      <div class="stage">
+        <div class="phone" role="img" aria-label="Preview of the Sadhana screen built in HTML">
+          <div class="scr">
+            <div class="scr-top"><span class="lg"><img src="assets/images/img-01-743763a565.webp" alt="">Sadhana</span><span class="rt"><span class="mini">0 DAY STREAK</span></span></div>
+            <div class="pad" style="padding-top:2px">
+              <div class="seg"><span class="on">My routine</span><span>Progress</span><span>☾ Focus</span></div>
+              <div class="card">
+                <div class="lbl">Your daily ritual</div>
+                <div style="font-size:11px;margin-top:6px;color:#6b5838">How do you feel?</div>
+                <div class="opts"><span>Overthinking</span><span class="on">Restless</span><span>Grateful</span><span>Seeking clarity</span></div>
+                <div style="font-size:11px;margin-top:8px;color:#6b5838">Practice time · Time available</div>
+                <div class="opts"><span class="on">Morning</span><span>Evening</span><span>5 min</span><span class="on">10 min</span><span>15 min</span><span>20 min</span></div>
+                <div class="countbtn" style="margin-top:10px">Begin my practice →</div>
+              </div>
+              <div class="card">
+                <div class="lbl">Suggested morning practice</div>
+                <div class="steps">
+                  <div class="step"><b>1</b>Gentle breathing<em>3 min</em></div>
+                  <div class="step"><b>2</b>राम · Naam Jaap<em>3 min</em></div>
+                  <div class="step"><b>3</b>Shanti Dhyana<em>4 min</em></div>
+                </div>
+              </div>
+              <div class="card">
+                <div class="lbl">Daily practice tracker</div>
+                <div class="checks"><span class="done"><i></i>Gita reading</span><span class="done"><i></i>Meditation</span><span><i></i>Japa mala</span><span><i></i>Breathing</span><span><i></i>Evening peace</span></div>
+              </div>
+            </div>
+            <div class="tabs"><span><i></i>Home</span><span><i></i>VedaVani</span><span class="on"><i></i>Sadhana</span><span><i></i>Wisdom</span><span><i></i>Profile</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature flip rv" id="jaap">
+      <div class="f-copy">
+        <p class="eyebrow"><span class="eb-en">Naam &amp; Mantra</span> <span class="eb-hi"><span class="eb-dot" aria-hidden="true">·</span> <span class="hi" lang="hi">नाम एवं मंत्र जप</span></span></p>
+        <h3>Jaap &amp; Mala<span class="hi" lang="hi">जप माला</span></h3>
+        <p class="intro">Tap the circle once for each repetition. Every completed round of 108 is counted as a mala, and your count stays with you.
+          <span class="hi" lang="hi">हर जप पर एक स्पर्श — 108 पर पूर्ण माला, और आपका लेखा आपके साथ।</span></p>
+        <ul class="flist">
+          <li><b>Naam:</b> राम, राधा, कृष्ण, शिव, वाहेगुरु, हरि.</li>
+          <li><b>16 mantras</b>, such as <span class="serif">ॐ नमः शिवाय</span>, <span class="serif">ॐ हनुमते नमः</span> and the Hare Krishna Mahamantra, plus <b>＋ My mantra</b> to add your own.</li>
+          <li><b>Targets</b> of 11, 27, 54 or 108, with undo and clear.</li>
+          <li><b>108 completion</b> adds to “malas today”; “repetitions today” keeps the daily count.</li>
+          <li><b>My Sankalpa:</b> a commitment of 7, 21, 40 or 108 days with a daily Jaap goal.</li>
+          <li>Optional gentle <b>haptics</b> and <b>repeat voice</b>; last seven days of repetitions.</li>
+        </ul>
+      </div>
+      <div class="stage">
+        <div class="phone" role="img" aria-label="Preview of the Jaap mala counter built in HTML">
+          <div class="scr">
+            <div class="scr-top"><span class="lg"><img src="assets/images/img-01-743763a565.webp" alt="">Sadhana</span><span class="rt"><span class="mini">♫</span></span></div>
+            <div class="pad" style="padding-top:0">
+              <div class="seg"><span class="on">Naam</span><span>Breath</span><span>Mantra</span><span>Meditate</span></div>
+              <div class="mala-wrap">
+                <div class="mala"><svg viewBox="0 0 210 210" aria-hidden="true"><circle cx="105" cy="105" r="86" fill="none" stroke="#d9b36a" stroke-width="1" opacity=".7"/><circle cx="105" cy="105" r="64" fill="#fffdf6" stroke="#e6d2a6" stroke-width="1"/><ellipse cx="130.0" cy="105.0" rx="11" ry="4.2" transform="rotate(0.0 130.0 105.0)" fill="none" stroke="#d9b36a" stroke-width=".7" opacity=".55"/><ellipse cx="128.1" cy="114.6" rx="11" ry="4.2" transform="rotate(22.5 128.1 114.6)" fill="none" stroke="#d9b36a" stroke-width=".7" opacity=".55"/><ellipse cx="122.7" cy="122.7" rx="11" ry="4.2" transform="rotate(45.0 122.7 122.7)" fill="none" stroke="#d9b36a" stroke-width=".7" opacity=".55"/><ellipse cx="114.6" cy="128.1" rx="11" ry="4.2" transform="rotate(67.5 114.6 128.1)" fill="none" stroke="#d9b36a" stroke-width=".7" opacity=".55"/><ellipse cx="105.0" cy="130.0" rx="11" ry="4.2" transform="rotate(90.0 105.0 130.0)" fill="none" stroke="#d9b36a" stroke-width=".7" opacity=".55"/><ellipse cx="95.4" cy="128.1" rx="11" ry="4.2" transform="rotate(112.5 95.4 128.1)" fill="none" stroke="#d9b36a" stroke-width=".7" opacity=".55"/><ellipse cx="87.3" cy="122.7" rx="11" ry="4.2" transform="rotate(135.0 87.3 122.7)" fill="none" stroke="#d9b36a" stroke-width=".7" opacity=".55"/><ellipse cx="81.9" cy="114.6" rx="11" ry="4.2" transform="rotate(157.5 81.9 114.6)" fill="none" stroke="#d9b36a" stroke-width=".7" opacity=".55"/><ellipse cx="80.0" cy="105.0" rx="11" ry="4.2" transform="rotate(180.0 80.0 105.0)" fill="none" stroke="#d9b36a" stroke-width=".7" opacity=".55"/><ellipse cx="81.9" cy="95.4" rx="11" ry="4.2" transform="rotate(202.5 81.9 95.4)" fill="none" stroke="#d9b36a" stroke-width=".7" opacity=".55"/><ellipse cx="87.3" cy="87.3" rx="11" ry="4.2" transform="rotate(225.0 87.3 87.3)" fill="none" stroke="#d9b36a" stroke-width=".7" opacity=".55"/><ellipse cx="95.4" cy="81.9" rx="11" ry="4.2" transform="rotate(247.5 95.4 81.9)" fill="none" stroke="#d9b36a" stroke-width=".7" opacity=".55"/><ellipse cx="105.0" cy="80.0" rx="11" ry="4.2" transform="rotate(270.0 105.0 80.0)" fill="none" stroke="#d9b36a" stroke-width=".7" opacity=".55"/><ellipse cx="114.6" cy="81.9" rx="11" ry="4.2" transform="rotate(292.5 114.6 81.9)" fill="none" stroke="#d9b36a" stroke-width=".7" opacity=".55"/><ellipse cx="122.7" cy="87.3" rx="11" ry="4.2" transform="rotate(315.0 122.7 87.3)" fill="none" stroke="#d9b36a" stroke-width=".7" opacity=".55"/><ellipse cx="128.1" cy="95.4" rx="11" ry="4.2" transform="rotate(337.5 128.1 95.4)" fill="none" stroke="#d9b36a" stroke-width=".7" opacity=".55"/><circle cx="105" cy="105" r="40" fill="#fffdf6" opacity=".85"/><circle class="bead guru" cx="105.0" cy="19.0" r="8.2"/><circle class="bead lit" cx="119.9" cy="20.3" r="6.6"/><circle class="bead lit" cx="134.4" cy="24.2" r="6.6"/><circle class="bead lit" cx="148.0" cy="30.5" r="6.6"/><circle class="bead lit" cx="160.3" cy="39.1" r="6.6"/><circle class="bead lit" cx="170.9" cy="49.7" r="6.6"/><circle class="bead lit" cx="179.5" cy="62.0" r="6.6"/><circle class="bead lit" cx="185.8" cy="75.6" r="6.6"/><circle class="bead lit" cx="189.7" cy="90.1" r="6.6"/><circle class="bead lit" cx="191.0" cy="105.0" r="6.6"/><circle class="bead lit" cx="189.7" cy="119.9" r="6.6"/><circle class="bead lit" cx="185.8" cy="134.4" r="6.6"/><circle class="bead lit" cx="179.5" cy="148.0" r="6.6"/><circle class="bead lit" cx="170.9" cy="160.3" r="6.6"/><circle class="bead lit" cx="160.3" cy="170.9" r="6.6"/><circle class="bead lit" cx="148.0" cy="179.5" r="6.6"/><circle class="bead lit" cx="134.4" cy="185.8" r="6.6"/><circle class="bead lit" cx="119.9" cy="189.7" r="6.6"/><circle class="bead lit" cx="105.0" cy="191.0" r="6.6"/><circle class="bead" cx="90.1" cy="189.7" r="6.6"/><circle class="bead" cx="75.6" cy="185.8" r="6.6"/><circle class="bead" cx="62.0" cy="179.5" r="6.6"/><circle class="bead" cx="49.7" cy="170.9" r="6.6"/><circle class="bead" cx="39.1" cy="160.3" r="6.6"/><circle class="bead" cx="30.5" cy="148.0" r="6.6"/><circle class="bead" cx="24.2" cy="134.4" r="6.6"/><circle class="bead" cx="20.3" cy="119.9" r="6.6"/><circle class="bead" cx="19.0" cy="105.0" r="6.6"/><circle class="bead" cx="20.3" cy="90.1" r="6.6"/><circle class="bead" cx="24.2" cy="75.6" r="6.6"/><circle class="bead" cx="30.5" cy="62.0" r="6.6"/><circle class="bead" cx="39.1" cy="49.7" r="6.6"/><circle class="bead" cx="49.7" cy="39.1" r="6.6"/><circle class="bead" cx="62.0" cy="30.5" r="6.6"/><circle class="bead" cx="75.6" cy="24.2" r="6.6"/><circle class="bead" cx="90.1" cy="20.3" r="6.6"/></svg><div class="mid"><span class="mt">Naam Jaap</span><span class="n" data-roll="54" data-roll-from="0">54</span><span class="o">of 108</span></div></div>
+                <div class="mantra-name"><div class="serif" lang="sa">राम</div><small>Ram ⌄</small></div>
+                <div style="font-size:10.5px;color:#7a6645;margin-top:2px">Tap the circle once for each repetition</div>
+                <div class="goal"><span>11</span><span>27</span><span class="on">54</span><span>108</span></div>
+                <div class="countbtn">+ Count</div>
+              </div>
+              <div class="card">
+                <div class="lbl">Last seven days</div>
+                <div class="bars"><i style="height:40%"></i><i style="height:65%"></i><i style="height:30%"></i><i style="height:85%"></i><i style="height:55%"></i><i style="height:100%"></i><i style="height:50%"></i></div>
+                <div class="days"><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span><span>M</span><span>T</span></div>
+              </div>
+            </div>
+            <div class="tabs"><span><i></i>Home</span><span><i></i>VedaVani</span><span class="on"><i></i>Sadhana</span><span><i></i>Wisdom</span><span><i></i>Profile</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature rv" id="wisdom">
+      <div class="f-copy">
+        <p class="eyebrow"><span class="eb-en">Wisdom &amp; scriptures</span> <span class="eb-hi"><span class="eb-dot" aria-hidden="true">·</span> <span class="hi" lang="hi">ज्ञान एवं शास्त्र</span></span></p>
+        <h3>Sacred Study<span class="hi" lang="hi">स्वाध्याय</span></h3>
+        <p class="intro">Look up a verse, search a teaching, or follow how people and ideas connect across the scriptures.
+          <span class="hi" lang="hi">श्लोक खोजिए, शिक्षा पढ़िए और शास्त्रों के बीच संबंध देखिए।</span></p>
+        <ul class="flist">
+          <li><b>Six ways to explore:</b> Search, Verse, People, Compare, Karma chain and Connections.</li>
+          <li><b>Nine sacred collections:</b> Bhagavad Gita, Yoga Sutras, Mahabharata, Ramayana, Upanishads, Rig Veda, Devi Mahatmya, Ashtavakra Gita and Kashmir Shaivism.</li>
+          <li><b>Cross-scripture comparison</b> of ideas such as Yoga, Dharma and Brahman.</li>
+          <li><b>Saved wisdom:</b> bookmark a reflection or passage to read again.</li>
+          <li><b>Today’s reflection</b> on Home, with a short Gita line and its meaning.</li>
+          <li><b>Reading Room · Svādhyāya</b> — chapter-by-chapter Gita reading with Sanskrit, transliteration and English, text size and bookmarks.<span class="soon">Coming soon</span></li>
+        </ul>
+        <div class="lib" style="margin-top:18px">
+          <div class="libcard"><img src="assets/images/img-05-058ebfd408.webp" alt="Bhagavad Gita cover art"><div><div class="dh" lang="hi">भगवद्गीता</div><h4>Bhagavad Gita</h4><p>The dialogue of Krishna and Arjuna on duty, devotion and understanding.</p><small>18 chapters · 700 verses · Reading Room<span class="soon">Coming soon</span></small></div></div>
+          <div class="libcard"><img src="assets/images/img-06-8cb19357cb.webp" alt="Upanishads cover art"><div><div class="dh" lang="hi">उपनिषद्</div><h4>Upanishads</h4><p>Teachings on the self, ultimate reality and the nature of knowledge.</p><small>Passage lookup · Reading Room<span class="soon">Coming soon</span></small></div></div>
+        </div>
+      </div>
+      <div class="stage">
+        <div class="phone" role="img" aria-label="Preview of the Wisdom and scriptures screen built in HTML">
+          <div class="scr">
+            <div class="scr-top"><span class="lg"><img src="assets/images/img-01-743763a565.webp" alt="">PadmaBodh</span><span class="rt"><span class="mini">♫ Music</span></span></div>
+            <h4>Wisdom &amp; scriptures</h4>
+            <div class="pad" style="padding-top:0">
+              <div class="card" style="margin-top:8px">
+                <div class="lbl">Viśvarūpa tools</div>
+                <div class="tools"><span class="on">Search</span><span>Verse</span><span>People</span><span>Compare</span><span>Karma chain</span><span>Connections</span></div>
+                <div style="margin-top:8px;border:1px solid #E3D2AE;border-radius:10px;padding:6px 9px;color:#8a7048;font-size:11px;background:#FFFCF3">Find a name, place or teaching across the collections.</div>
+              </div>
+              <div class="card">
+                <div class="lbl">Nine sacred collections</div>
+                <div class="books"><span>Bhagavad Gita</span><span>Yoga Sutras</span><span>Mahabharata</span><span>Ramayana</span><span>Upanishads</span><span>Rig Veda</span><span>Devi Mahatmya</span><span>Ashtavakra Gita</span><span>Kashmir Shaivism</span></div>
+              </div>
+              <div class="card">
+                <div class="lbl">Cross-scripture comparison</div>
+                <div class="opts"><span>Yoga</span><span>Dharma</span><span>Brahman</span></div>
+              </div>
+              <div class="card">
+                <div class="lbl">Saved wisdom</div>
+                <div style="font-size:11px;color:#7a6645;margin-top:4px">Tap the bookmark on Home to save a reflection.</div>
+              </div>
+            </div>
+            <div class="tabs"><span><i></i>Home</span><span><i></i>VedaVani</span><span><i></i>Sadhana</span><span class="on"><i></i>Wisdom</span><span><i></i>Profile</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="rr rv" id="reading-room">
+      <div class="sec-head rr-head">
+        <p class="eyebrow"><span class="eb-en">Reading Room</span> <span class="eb-hi"><span class="eb-dot" aria-hidden="true">·</span> <span class="hi" lang="hi">स्वाध्याय</span></span></p>
+        <h3 class="rr-title">Svādhyāya — a quiet place for sacred study<span class="hi" lang="hi">स्वाध्याय · पवित्र अध्ययन का एक शांत स्थान</span></h3>
+        <p class="soon-line"><span class="soon">Coming soon</span></p>
+        <div class="divider">✦</div>
+        <p>The planned Reading Room follows the Svādhyāya design: read in the original Sanskrit with Hindi and English meanings, study each word, compare commentaries, check the source, and reflect.</p>
+      </div>
+
+      <div class="rr-phones">
+        <figure class="rr-fig">
+          <div class="rr-phone" role="img" aria-label="Design preview of the Svādhyāya library home">
+            <div class="rr-scr">
+              <div class="rr-status"><span>9:41</span><span class="rr-notch"></span><span class="rr-sig">▮▮ ◗</span></div>
+              <div class="rr-top">
+                <span class="rr-brand"><img src="assets/images/img-01-743763a565.webp" alt=""><span><b>PadmaBodh</b><small><span lang="hi">स्वाध्याय</span> · Svādhyāya</small></span></span>
+                <span class="rr-icons"><i>☺</i><i>⌕</i></span>
+              </div>
+              <div class="rr-hero">
+                <div class="rr-hero-txt">
+                  <small><span lang="hi">स्वाध्याय</span> · Svādhyāya</small>
+                  <b>A quiet place<br>for sacred study.</b>
+                  <span>Read at your own pace, in the original Sanskrit with Hindi and English meanings.</span>
+                  <em>Continue · Bhagavad Gita 2.47 →</em>
+                </div>
+              </div>
+              <div class="rr-card rr-practice">
+                <b>Your Reading Practice</b>
+                <span>12 of 700 Gita verses opened · 42 verses total read</span>
+                <div class="rr-bar"><i style="width:18%"></i></div>
+                <small>♨ 3-day streak</small>
+              </div>
+              <div class="rr-lbl">Quick Access</div>
+              <div class="rr-chips"><span class="on"><i></i>Bhagavad Gita</span><span>Upanishads</span><span>Ramayana</span><span>Yoga Sutras</span></div>
+              <div class="rr-lbl">Library Shelf</div>
+              <div class="rr-sub">Curated wisdom, timeless collections</div>
+              <div class="rr-shelf">
+                <div><img src="assets/images/img-05-058ebfd408.webp" alt="Bhagavad Gita cover art"><span>Bhagavad Gita</span></div>
+                <div><img src="assets/images/img-06-8cb19357cb.webp" alt="Upanishads cover art"><span>The Principal Upanishads</span></div>
+                <div><img class="rr-crop-moon" src="assets/images/img-03-6cf0fbdeff.webp" alt="Ramayana shelf art"><span>Ramayana</span></div>
+                <div><span class="rr-yogacover" aria-hidden="true"><svg viewBox="0 0 60 80"><circle cx="30" cy="22" r="6" fill="none" stroke="#8a6426" stroke-width="1.6"/><path d="M30 30c-8 0-14 6-16 14 5-3 10-4 16-4s11 1 16 4c-2-8-8-14-16-14z" fill="none" stroke="#8a6426" stroke-width="1.6"/><path d="M12 50c6 4 12 5 18 5s12-1 18-5M18 60c4 2 8 3 12 3s8-1 12-3" fill="none" stroke="#8a6426" stroke-width="1.4"/></svg></span><span>Yoga Sutras</span></div>
+              </div>
+              <div class="rr-tabs"><span class="on"><i></i>Home</span><span><i></i>Granth Darshan</span><span><i></i>VedaVani AI</span><span><i></i>Bookmarks</span><span><i></i>Menu</span></div>
+            </div>
+          </div>
+          <figcaption>Svādhyāya library home</figcaption>
+        </figure>
+
+        <figure class="rr-fig">
+          <div class="rr-phone" role="img" aria-label="Design preview of Deep Verse Study showing Bhagavad Gita 2.47">
+            <div class="rr-scr rr-deep">
+              <div class="rr-status"><span>9:41</span><span class="rr-notch"></span><span class="rr-sig">▮▮ ◗</span></div>
+              <div class="rr-top rr-top2">
+                <span class="rr-back">‹</span>
+                <b>Deep Verse Study</b>
+                <span class="rr-icons"><i>▤</i><i>⌕</i></span>
+              </div>
+              <div class="rr-versecard">
+                <div class="rr-vtitle">Bhagavad Gita 2.47</div>
+                <div class="rr-vlbl">Verse</div>
+                <p class="rr-verse" lang="sa">कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।<br>मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि॥</p>
+                <div class="rr-vlbl">Translation</div>
+                <p class="rr-trans">Read at your own pace, in original Sanskrit with Hindi and English meanings.</p>
+                <p class="rr-trans rr-muted">Word-by-word meaning, commentaries and source verification are planned study tools.</p>
+                <div class="rr-verified">✓ Verified Source</div>
+              </div>
+              <div class="rr-tools">
+                <span><i>Aa</i>Shabda<br>Bodh</span>
+                <span><i>▤</i>Bhashya<br>Darshan</span>
+                <span><i>◗</i>Audio<br>Recitation</span>
+                <span><i>◌</i>Ask<br>VedaVani</span>
+              </div>
+            </div>
+          </div>
+          <figcaption>Deep Verse Study · Bhagavad Gita 2.47</figcaption>
+        </figure>
+      </div>
+
+      <div class="rr-journey">
+        <h4 class="rr-h4">Study journey <span class="hi" lang="hi">अध्ययन यात्रा</span></h4>
+        <ol class="rr-steps">
+          <li><b>1</b><span>Intention &amp; Goal</span></li>
+          <li><b>2</b><span>Svādhyāya Dashboard</span></li>
+          <li><b>3</b><span>Deep Verse Study</span></li>
+          <li><b>4</b><span>Tool Integration<small>Shabda · Bhashya · Pramana</small></span></li>
+          <li><b>5</b><span>Reflection &amp; Manan<small>VedaVani</small></span></li>
+          <li><b>6</b><span>Smriti Journey Journal</span></li>
+        </ol>
+      </div>
+
+      <div class="rr-feats">
+        <article class="rr-feat"><p class="rr-fn">Feature 01</p><h4>Anveshan <span class="hi" lang="hi">अन्वेषण</span> <small>Search</small></h4><ul><li>Semantic filters</li><li>Result preview</li></ul><span class="soon">Coming soon</span></article>
+        <article class="rr-feat"><p class="rr-fn">Feature 02</p><h4>Shabda Bodh <span class="hi" lang="hi">शब्द बोध</span> <small>Linguistic analysis</small></h4><ul><li>Word-by-word separation</li><li>Grammatical breakdown</li></ul><span class="rr-ex" lang="sa">अधिकारः — adhikāraḥ</span><span class="soon">Coming soon</span></article>
+        <article class="rr-feat"><p class="rr-fn">Feature 03</p><h4>Bhashya Darshan <span class="hi" lang="hi">भाष्य दर्शन</span> <small>Commentaries</small></h4><ul><li>Multi-tradition commentaries</li><li>Advaita · Viśiṣṭādvaita · Dvaita</li></ul><span class="soon">Coming soon</span></article>
+        <article class="rr-feat"><p class="rr-fn">Feature 04</p><h4>Pramana <span class="hi" lang="hi">प्रमाण</span> <small>Source verification</small></h4><ul><li>Attestations and consensus across editions</li><li>Scriptural source shown with each verse</li></ul><span class="soon">Coming soon</span></article>
+        <article class="rr-feat"><p class="rr-fn">Feature 05</p><h4>Shravan &amp; Manan <span class="hi" lang="hi">श्रवण एवं मनन</span> <small>Audio &amp; reflection</small></h4><ul><li>Waveform player</li><li>Recitation speed controls</li><li>VedaVani AI reflection assistant</li></ul><span class="soon">Coming soon</span></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec night" id="panchanga">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow"><span class="eb-en">Time, as the tradition keeps it</span> <span class="eb-hi"><span class="eb-dot" aria-hidden="true">·</span> <span class="hi" lang="hi">काल का वैदिक क्रम</span></span></p>
+      <h2 class="title">Panchanga &amp; the 27 Nakshatras<span class="hi" lang="hi">पंचांग एवं २७ नक्षत्र</span></h2>
+      <div class="divider">✦</div>
+      <p>Each day’s Tithi, Nakshatra and Rahu Kaal, with sun timings, Yoga, Karana and Abhijit. Below is a sample for Gurugram, 29 December 2026.</p>
+    </div>
+    <div class="sunmoon rv" role="img" aria-label="Sun and Moon emblem surrounded by a ring of moon phases and lotus petals">
+      <img src="assets/images/img-07-3314bd9e6e.webp" alt="" width="402" height="402">
+      <img class="sm-ring" src="assets/images/img-07-3314bd9e6e.webp" alt="" width="402" height="402" aria-hidden="true">
+    </div>
+    <div class="p-layout">
+      <div class="pcard rv" role="img" aria-label="Preview of Daily Panchang for Gurugram on 29 December 2026">
+        <div class="row"><h3>Daily Panchang</h3><span style="font-size:12px;color:var(--nmuted)">Sample</span></div>
+        <div class="selects"><span>Gurugram</span><span>29/12/2026</span></div>
+        <div class="meta" style="margin-top:8px">Tuesday · At sunrise 07:13 · Asia/Kolkata</div>
+        <div class="limbs">
+          <div class="limb"><div class="k">Tithi</div><b>Krishna Shashthi</b><small>UNTIL 13:25</small></div>
+          <div class="limb"><div class="k">Nakshatra</div><b>Purva-Phalguni</b><small>UNTIL 15:43</small></div>
+          <div class="limb"><div class="k">Rahu Kaal</div><b>14:59–16:17</b><small>LOCAL TIME</small></div>
+        </div>
+        <div class="full">
+          <div class="hd">▾ Full Panchang · sun &amp; timings</div>
+          <dl>
+            <dt>Sunrise / Sunset</dt><dd>07:13 / 17:34</dd>
+            <dt>Yoga at sunrise</dt><dd>Ayushman · until 15:31</dd>
+            <dt>Karana at sunrise</dt><dd>Vanija · until 13:25</dd>
+            <dt>Abhijit</dt><dd>12:03–12:45</dd>
+          </dl>
+        </div>
+        <p class="approx">Approximate Lahiri calculations using Astronomy Engine. City centre, sea level, local 24-hour time. Traditions may differ.</p>
+      </div>
+      <div class="five rv">
+        <div class="f"><div class="num">१</div><div><b>Tithi <span class="sk" lang="sa">तिथि</span></b><p>Lunar day — one of 30 lunar phases, measured by the Moon’s distance from the Sun.</p></div></div>
+        <div class="f"><div class="num">२</div><div><b>Vāra <span class="sk" lang="sa">वार</span></b><p>Weekday — the seven-day cycle from Ravivāra (Sunday) to Shanivāra (Saturday).</p></div></div>
+        <div class="f"><div class="num">३</div><div><b>Nakshatra <span class="sk" lang="sa">नक्षत्र</span></b><p>Lunar mansion — one of 27 star divisions along the Moon’s path.</p></div></div>
+        <div class="f"><div class="num">४</div><div><b>Yoga <span class="sk" lang="sa">योग</span></b><p>One of 27 combinations calculated from the positions of the Sun and the Moon.</p></div></div>
+        <div class="f"><div class="num">५</div><div><b>Karana <span class="sk" lang="sa">करण</span></b><p>Half a Tithi.</p></div></div>
+      </div>
+    </div>
+    <div class="naks rv">
+      <h3>The 27 Nakshatras · <span class="sk" lang="sa">सत्ताईस नक्षत्र</span></h3>
+      <p class="cap">Each Nakshatra has its own symbol. The Daily Panchang shows the Nakshatra of the day.</p>
+      <div class="nakgrid"><div class="nak"><img src="assets/images/img-08-3114fc8553.webp" alt="Ashwini symbol: Horse Head"><div class="n">01</div><b>Ashwini</b><span class="sk" lang="sa">अश्विनी</span><small>Horse Head</small></div>
+<div class="nak"><img src="assets/images/img-09-34e9a4f4fe.webp" alt="Bharani symbol: Yoni · Vessel"><div class="n">02</div><b>Bharani</b><span class="sk" lang="sa">भरणी</span><small>Yoni · Vessel</small></div>
+<div class="nak"><img src="assets/images/img-10-b34dfbcb08.webp" alt="Krittika symbol: Flame · Razor"><div class="n">03</div><b>Krittika</b><span class="sk" lang="sa">कृत्तिका</span><small>Flame · Razor</small></div>
+<div class="nak"><img src="assets/images/img-11-e4cbb7eb3b.webp" alt="Rohini symbol: Chariot · Cart"><div class="n">04</div><b>Rohini</b><span class="sk" lang="sa">रोहिणी</span><small>Chariot · Cart</small></div>
+<div class="nak"><img src="assets/images/img-12-087d5943fb.webp" alt="Mrigashira symbol: Deer Head"><div class="n">05</div><b>Mrigashira</b><span class="sk" lang="sa">मृगशिरा</span><small>Deer Head</small></div>
+<div class="nak"><img src="assets/images/img-13-66062177c0.webp" alt="Ardra symbol: Teardrop"><div class="n">06</div><b>Ardra</b><span class="sk" lang="sa">आर्द्रा</span><small>Teardrop</small></div>
+<div class="nak"><img src="assets/images/img-14-41266ef079.webp" alt="Punarvasu symbol: Bow & Quiver"><div class="n">07</div><b>Punarvasu</b><span class="sk" lang="sa">पुनर्वसु</span><small>Bow & Quiver</small></div>
+<div class="nak"><img src="assets/images/img-15-3d4b9bc5af.webp" alt="Pushya symbol: Lotus Flower"><div class="n">08</div><b>Pushya</b><span class="sk" lang="sa">पुष्य</span><small>Lotus Flower</small></div>
+<div class="nak"><img src="assets/images/img-16-2cd87b8515.webp" alt="Ashlesha symbol: Coiled Serpent"><div class="n">09</div><b>Ashlesha</b><span class="sk" lang="sa">श्लेषा</span><small>Coiled Serpent</small></div>
+<div class="nak"><img src="assets/images/img-17-d68216a3d8.webp" alt="Magha symbol: Royal Throne"><div class="n">10</div><b>Magha</b><span class="sk" lang="sa">मघा</span><small>Royal Throne</small></div>
+<div class="nak"><img src="assets/images/img-18-a8a9586edf.webp" alt="Purva Phalguni symbol: Hammock"><div class="n">11</div><b>Purva Phalguni</b><span class="sk" lang="sa">पूर्व फाल्गुनी</span><small>Hammock</small></div>
+<div class="nak"><img src="assets/images/img-19-53e00ca8fe.webp" alt="Uttara Phalguni symbol: Bed · Cot"><div class="n">12</div><b>Uttara Phalguni</b><span class="sk" lang="sa">उत्तर फाल्गुनी</span><small>Bed · Cot</small></div>
+<div class="nak"><img src="assets/images/img-20-b71d88af06.webp" alt="Hasta symbol: Open Hand"><div class="n">13</div><b>Hasta</b><span class="sk" lang="sa">हस्त</span><small>Open Hand</small></div>
+<div class="nak"><img src="assets/images/img-21-542ea55821.webp" alt="Chitra symbol: Shining Gem"><div class="n">14</div><b>Chitra</b><span class="sk" lang="sa">चित्रा</span><small>Shining Gem</small></div>
+<div class="nak"><img src="assets/images/img-22-5d3559eca0.webp" alt="Swati symbol: Plant Sprout"><div class="n">15</div><b>Swati</b><span class="sk" lang="sa">स्वाती</span><small>Plant Sprout</small></div>
+<div class="nak"><img src="assets/images/img-23-0676407b99.webp" alt="Vishakha symbol: Triumphal Arch"><div class="n">16</div><b>Vishakha</b><span class="sk" lang="sa">विशाखा</span><small>Triumphal Arch</small></div>
+<div class="nak"><img src="assets/images/img-24-bc3d3538b4.webp" alt="Anuradha symbol: Lotus"><div class="n">17</div><b>Anuradha</b><span class="sk" lang="sa">अनुराधा</span><small>Lotus</small></div>
+<div class="nak"><img src="assets/images/img-25-726b778a12.webp" alt="Jyeshtha symbol: Umbrella"><div class="n">18</div><b>Jyeshtha</b><span class="sk" lang="sa">ज्येष्ठा</span><small>Umbrella</small></div>
+<div class="nak"><img src="assets/images/img-26-e1cfd0db64.webp" alt="Mula symbol: Tree Roots"><div class="n">19</div><b>Mula</b><span class="sk" lang="sa">मूल</span><small>Tree Roots</small></div>
+<div class="nak"><img src="assets/images/img-27-b3310842b3.webp" alt="Purva Ashadha symbol: Winnowing Fan"><div class="n">20</div><b>Purva Ashadha</b><span class="sk" lang="sa">पूर्व आषाढ़</span><small>Winnowing Fan</small></div>
+<div class="nak"><img src="assets/images/img-28-11d674ea7c.webp" alt="Uttara Ashadha symbol: Elephant Tusk"><div class="n">21</div><b>Uttara Ashadha</b><span class="sk" lang="sa">उत्तर आषाढ़</span><small>Elephant Tusk</small></div>
+<div class="nak"><img src="assets/images/img-29-c52ac22360.webp" alt="Shravana symbol: Ear"><div class="n">22</div><b>Shravana</b><span class="sk" lang="sa">श्रवण</span><small>Ear</small></div>
+<div class="nak"><img src="assets/images/img-30-5a4402b658.webp" alt="Dhanishtha symbol: Drum (Mridanga)"><div class="n">23</div><b>Dhanishtha</b><span class="sk" lang="sa">धनिष्ठा</span><small>Drum (Mridanga)</small></div>
+<div class="nak"><img src="assets/images/img-31-fa4017e115.webp" alt="Shatabhisha symbol: Circle of 100 Stars"><div class="n">24</div><b>Shatabhisha</b><span class="sk" lang="sa">शतभिषा</span><small>Circle of 100 Stars</small></div>
+<div class="nak"><img src="assets/images/img-32-f4a5e74f31.webp" alt="Purva Bhadrapada symbol: Sword · Front of Bed"><div class="n">25</div><b>Purva Bhadrapada</b><span class="sk" lang="sa">पूर्व भाद्रपद</span><small>Sword · Front of Bed</small></div>
+<div class="nak"><img src="assets/images/img-33-6adc33f0c4.webp" alt="Uttara Bhadrapada symbol: Serpent · Back of Bed"><div class="n">26</div><b>Uttara Bhadrapada</b><span class="sk" lang="sa">उत्तर भाद्रपद</span><small>Serpent · Back of Bed</small></div>
+<div class="nak"><img src="assets/images/img-34-0102134ee2.webp" alt="Revati symbol: Fish"><div class="n">27</div><b>Revati</b><span class="sk" lang="sa">रेवती</span><small>Fish</small></div></div>
+      <p class="swipe-hint" aria-hidden="true">Swipe to see all 27 →</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec db" id="dishabodh" aria-labelledby="dishabodh-title">
+  <div class="wrap">
+    <div class="db-intro rv">
+      <img class="db-logo" src="assets/images/img-35-b26dda3399.webp" alt="DishaBodh दिशाबोध · Vastu Compass · by PadmaBodh">
+      <div class="db-copy">
+        <p class="eyebrow"><span class="eb-en">The Vastu part of PadmaBodh</span> <span class="eb-hi"><span class="eb-dot" aria-hidden="true">·</span> <span class="hi" lang="hi">पद्मबोध का वास्तु अंग</span></span></p>
+        <h2 class="title" id="dishabodh-title">DishaBodh — <span class="sk" lang="hi">दिशाबोध</span><span class="hi db-subtitle" lang="en">Vastu Compass by PadmaBodh</span></h2>
+        <p class="soon-line"><span class="soon">Coming soon</span></p>
+        <div class="divider">✦</div>
+        <p>DishaBodh is the Vastu part of PadmaBodh. It is planned as a compass with directional guidance to help you recognise the eight directions in your home and prayer space.</p>
+        <p class="hi" lang="hi">दिशाबोध पद्मबोध का वास्तु भाग है। यह आगामी कम्पास घर और पूजा-स्थान की आठों दिशाओं को पहचानने में सहायता देगा।</p>
+        <p>Vastu Shastra is the traditional Indian practice of considering orientation, natural light and ventilation when arranging a space. Its directional guidance offers a quiet starting point for arranging your home with awareness; interpretations differ among traditions.</p>
+      </div>
+    </div>
+
+    <div class="db-chakras rv">
+        <figure class="db-panel db-light">
+          <div class="vchakra" role="img" aria-label="Ivory and gold Vastu Chakra showing the eight directions, with Hanuman and his gada upright in the centre">
+            <div class="vglow" aria-hidden="true"></div>
+            <img class="vdisc" src="assets/images/img-36-201c60bd5e.webp" alt="" width="960" height="960">
+            <img class="vcenter" src="assets/images/img-37-5f54d84bb2.webp" alt="" width="320" height="320">
+          </div>
+          <figcaption>Ivory Vastu Chakra · वास्तु चक्र</figcaption>
+        </figure>
+        <figure class="db-panel db-dark">
+          <div class="vchakra" role="img" aria-label="Midnight Vastu Chakra showing the eight directions, with Hanuman and his gada upright in the centre">
+            <div class="vglow" aria-hidden="true"></div>
+            <img class="vdisc" src="assets/images/img-38-94a7b5356c.webp" alt="" width="960" height="960">
+            <img class="vcenter" src="assets/images/img-39-de615d2bd4.webp" alt="" width="320" height="320">
+          </div>
+          <figcaption>Midnight Vastu Chakra · वास्तु चक्र</figcaption>
+        </figure>
+    </div>
+
+    <div class="db-controls"><button type="button" class="db-pause" aria-pressed="false">Pause motion</button></div>
+    <div class="db-directions rv">
+      <div class="sec-head">
+        <h3 class="db-dirtitle">Ashta Dik · <span class="sk" lang="sa">अष्ट दिक्</span></h3>
+        <p>The four cardinal directions and the four corners between them.<span class="hi" lang="hi"> चार मुख्य दिशाएँ और चार कोण।</span></p>
+      </div>
+      <div class="db-grid">
+        <div class="db-dir"><div class="db-code">N</div><div><div class="db-diname"><span class="sk" lang="hi">उत्तर</span><b>North</b></div><p>The reference point of the compass, traditionally associated with Kubera.</p></div></div>
+        <div class="db-dir"><div class="db-code">NE</div><div><div class="db-diname"><span class="sk" lang="hi">ईशान</span><b>Northeast</b></div><p>The corner between North and East, traditionally preferred in many Vastu schools for prayer or meditation.</p></div></div>
+        <div class="db-dir"><div class="db-code">E</div><div><div class="db-diname"><span class="sk" lang="hi">पूर्व</span><b>East</b></div><p>The direction of sunrise, traditionally associated with morning light.</p></div></div>
+        <div class="db-dir"><div class="db-code">SE</div><div><div class="db-diname"><span class="sk" lang="hi">आग्नेय</span><b>Southeast</b></div><p>The corner between East and South, traditionally associated with Agni, the element of fire.</p></div></div>
+        <div class="db-dir"><div class="db-code">S</div><div><div class="db-diname"><span class="sk" lang="hi">दक्षिण</span><b>South</b></div><p>The direction opposite North, considered when planning rooms and sunlight.</p></div></div>
+        <div class="db-dir"><div class="db-code">SW</div><div><div class="db-diname"><span class="sk" lang="hi">नैऋत्य</span><b>Southwest</b></div><p>The corner between South and West, traditionally regarded as a stable part of the home.</p></div></div>
+        <div class="db-dir"><div class="db-code">W</div><div><div class="db-diname"><span class="sk" lang="hi">पश्चिम</span><b>West</b></div><p>The direction of sunset, traditionally associated with afternoon and evening light.</p></div></div>
+        <div class="db-dir"><div class="db-code">NW</div><div><div class="db-diname"><span class="sk" lang="hi">वायव्य</span><b>Northwest</b></div><p>The corner between West and North, traditionally associated with Vayu, the element of air.</p></div></div>
+      </div>
+      <p class="db-note">The turning chakras are decorative illustrations of the eight directions.</p>
+    </div>
+
+    <div class="dbc rv" id="disha-compass">
+      <div class="sec-head">
+        <p class="eyebrow"><span class="eb-en">Compass demo</span> <span class="eb-hi"><span class="eb-dot" aria-hidden="true">·</span> <span class="hi" lang="hi">दिशा सूचक</span></span></p>
+        <h3 class="db-dirtitle">Working Vastu compass<span class="hi" lang="hi">कार्यशील वास्तु कम्पास</span></h3>
+        <p class="soon-line"><span class="soon">DishaBodh app · Coming soon</span></p>
+        <p>Turn with your phone, or use the slider and direction buttons. The guidance card follows the direction you face.<span class="hi" lang="hi"> फ़ोन घुमाइए या स्लाइडर और दिशा बटन का उपयोग कीजिए।</span></p>
+      </div>
+      <div class="dbc-layout">
+        <div class="dbc-stage">
+          <div class="dbc-pointer" aria-hidden="true"><span>Facing</span></div>
+          <div class="dbc-dialbox" id="dbcDialbox" role="img" aria-label="Vastu compass dial">
+            <div class="dbc-rotor" id="dbcRotor">
+              <img class="dbc-disc" src="assets/images/img-36-201c60bd5e.webp" alt="" width="960" height="960" draggable="false">
+              <svg class="dbc-ticks" viewBox="0 0 400 400" aria-hidden="true">
+                <g id="dbcTickG"></g>
+              </svg>
+            </div>
+            <img class="dbc-center" src="assets/images/img-37-5f54d84bb2.webp" alt="" width="320" height="320" draggable="false">
+          </div>
+          <p class="dbc-draghint">Drag the dial to turn it</p>
+        </div>
+        <div class="dbc-panel">
+          <div class="dbc-read" aria-live="polite">
+            <div class="dbc-deg" id="dbcDeg"><span class="roll" data-roll="45" aria-hidden="true"></span><span class="roll-sfx" aria-hidden="true">°</span><span class="sr" id="dbcDegTxt">45°</span></div>
+            <div class="dbc-face"><b id="dbcCode">NE</b><span class="sk" lang="hi" id="dbcDeva">ईशान</span><span id="dbcName">Northeast</span></div>
+            <div class="dbc-mode" id="dbcMode">Manual mode</div>
+          </div>
+          <div class="dbc-actions">
+            <button type="button" class="btn btn-gold btn-sm" id="dbcEnable">Enable compass</button>
+            <button type="button" class="db-pause" id="dbcManual" hidden>Use manual mode</button>
+          </div>
+          <p class="dbc-status" id="dbcStatus">Manual mode: drag the dial, move the slider, or tap a direction.</p>
+          <label class="dbc-slider"><span>Manual direction <output id="dbcSliderOut">45°</output></span>
+            <input type="range" id="dbcSlider" min="0" max="359" step="1" value="45" aria-label="Manual compass heading in degrees">
+          </label>
+          <div class="dbc-chips" id="dbcChips" role="group" aria-label="Choose a direction"></div>
+          <article class="dbc-card" id="dbcCard"></article>
+          <p class="dbc-cal">Calibrate by moving your phone in a figure-8; keep away from metal and magnets.</p>
+          <p class="dbc-secure" id="dbcSecure">Phone compass sensors work only on a secure page (HTTPS). If the sensor is unavailable or permission is declined, manual mode stays available.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="dbg rv" id="vastu-guide">
+      <div class="sec-head">
+        <p class="eyebrow"><span class="eb-en">Vastu guide</span> <span class="eb-hi"><span class="eb-dot" aria-hidden="true">·</span> <span class="hi" lang="hi">वास्तु मार्गदर्शिका</span></span></p>
+        <h3 class="db-dirtitle">Browse by direction or room</h3>
+        <p>Traditional guidance from the DishaBodh database. Search, or filter by direction and room.</p>
+      </div>
+      <div class="dbg-controls">
+        <label class="dbg-search"><span class="sr">Search the Vastu guide</span><input type="search" id="dbgQ" placeholder="Search e.g. kitchen, तुलसी, North-East" autocomplete="off"></label>
+        <label><span>Direction</span><select id="dbgDir"><option value="">All directions</option></select></label>
+        <label><span>Room</span><select id="dbgRoom"><option value="">All rooms</option></select></label>
+        <button type="button" class="db-pause" id="dbgReset">Reset</button>
+      </div>
+      <div class="dbg-tabs" role="tablist" aria-label="Guide sections">
+        <button type="button" role="tab" data-tab="directions" aria-selected="true">16 directions</button>
+        <button type="button" role="tab" data-tab="rooms" aria-selected="false">Rooms</button>
+        <button type="button" role="tab" data-tab="elements" aria-selected="false">Five elements</button>
+        <button type="button" role="tab" data-tab="general" aria-selected="false">Do's &amp; don'ts</button>
+      </div>
+      <p class="dbg-count" id="dbgCount" aria-live="polite"></p>
+      <div class="dbg-results" id="dbgResults"></div>
+      <details class="dbg-variants"><summary>Where traditions differ</summary><div id="dbgVariants"></div></details>
+      <p class="dbg-disc" id="dbgDisc"></p>
+    </div>
+  </div>
+</section>
+
+<script>
+(function(){
+ var s=document.getElementById('dishabodh');
+ var b=s&&s.querySelector('.db-pause');
+ if(!b)return;
+ b.addEventListener('click',function(){
+   var p=s.classList.toggle('paused');
+   b.setAttribute('aria-pressed',p?'true':'false');
+   b.textContent=p?'Resume motion':'Pause motion';
+ });
+})();
+</script>
+
+<section class="sec han" id="hanumat">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow"><span class="eb-en">Official devotional sub-brand</span> <span class="eb-hi"><span class="eb-dot" aria-hidden="true">·</span> <span class="hi" lang="hi">पद्मबोध का भक्ति अंग</span></span></p>
+      <h2 class="title">Hanumat — by PadmaBodh<span class="hi" lang="hi">हनुमत् साधना · दर्शन, पाठ और जाप</span></h2>
+      <div class="divider">✦</div>
+    </div>
+    <div class="han-layout">
+      <div class="han-brand rv">
+        <img src="assets/images/img-40-38b9e88fc7.webp" alt="Original Hanumat round logo">
+        <div class="nm">Hanumat</div>
+        <div class="by">by PadmaBodh</div>
+        <div class="tl" lang="hi">बल, बुद्धि, विद्या और भक्ति।</div>
+        <a class="btn btn-line" style="margin-top:16px" href="https://padmabodh.vercel.app/hanumant/">Open Hanumant Sadhna →</a>
+      </div>
+      <div class="rv">
+        <div class="granths">
+          <div class="g"><div class="sk" lang="hi">श्री हनुमान चालीसा</div><b>Hanuman Chalisa</b><small>2 opening dohas, 40 chaupais, closing doha · 43 पद</small></div>
+          <div class="g"><div class="sk" lang="hi">सुन्दरकाण्ड</div><b>Sundarkand</b><small>Complete text · 3 mangalacharan shlokas &amp; dohas 1–60</small></div>
+          <div class="g"><div class="sk" lang="hi">बजरंग बाण</div><b>Bajrang Baan</b><small>A पाठ for protection · 37 पद</small></div>
+          <div class="g"><div class="sk" lang="hi">संकटमोचन हनुमानाष्टक</div><b>Hanumanashtak</b><small>Eight chhands &amp; closing doha</small></div>
+          <div class="g"><div class="sk" lang="hi">हनुमान आरती</div><b>Hanuman Aarti</b><small>Closing of the पाठ, with the diya</small></div>
+          <div class="g"><div class="sk" lang="sa">द्वादश नाम</div><b>Dwadash Nam</b><small>The 12 names of Hanuman, in पावन ज्ञान</small></div>
+          <div class="g"><div class="sk" lang="hi">हनुमान बाहुक</div><b>Hanuman Bahuk</b><small>Gita Press sequence, 44 padas<span class="soon">Coming soon</span></small></div>
+          <div class="g"><div class="sk" lang="sa">ॐ हनुमते नमः</div><b>Mantras &amp; Jaap</b><small>हनुमते नमः, श्री राम, बजरंगबली and more on a 108-bead mala</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="feature rv" style="margin-top:44px">
+      <div class="reader" role="img" aria-label="Preview of the Hanuman Chalisa reader">
+        <div class="k" lang="hi">तुलसीदास कृत</div>
+        <h4 lang="hi">श्री हनुमान चालीसा</h4>
+        <div class="rtools"><span>A-</span><span class="on">Auto</span><span>A+</span><span>A++</span><span>कार्ड</span><span>संपूर्ण पाठ</span></div>
+        <div class="doha">
+          <div class="pos" lang="hi">दोहा · 1 / 43</div>
+          <div class="serif" lang="hi">श्रीगुरु चरन सरोज रज, निज मनु मुकुरु सुधारि।<br>बरनउँ रघुबर बिमल जसु, जो दायकु फल चारि॥</div>
+          <div class="arth" lang="hi">गुरु के चरणों से मन को साफ कर राम का यश गाते हैं — वही चारों फल देता है।</div>
+        </div>
+        <div class="rnav"><span lang="hi">‹ पूर्व</span><span lang="hi">सूची</span><span lang="hi">आगे ›</span></div>
+      </div>
+      <div class="f-copy">
+        <h3 style="font-size:clamp(28px,7vw,38px)">Read, understand, remember<span class="hi" lang="hi" style="display:block;margin:6px 0 0">पढ़ें, समझें, स्मरण रखें</span></h3>
+        <div class="feat-chips">
+          <span>Original Devanagari text</span>
+          <span><span class="hi" lang="hi">सरल हिंदी अर्थ</span> · Hindi meaning</span>
+          <span>English meaning</span>
+          <span>Pronunciation in English letters (EN mode)</span>
+          <span>Reading position remembered</span>
+          <span>Adjustable text size A- to A++</span>
+          <span>Device voice reading (preview)</span>
+          <span>Verse list &amp; card / full-text view</span>
+          <span>Bookmarks<span class="soon">Coming soon</span></span>
+        </div>
+        <ul class="flist">
+          <li><b>16 darshan</b> forms with their tradition, offering and story.</li>
+          <li><b>11-day Sankalp</b> with day-by-day guidance, puja vidhi and offerings.</li>
+          <li><b>पावन ज्ञान:</b> Panchamukhi Hanuman mantra and five faces, sacred yantras, and the 12 names.</li>
+          <li><b>श्री राम naam jaap</b> on the Hanumant mala, with sound and haptics you can switch off.</li>
+          <li>Hindi / English and light / dark modes. No login needed; progress stays on your device.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="vedavani">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow"><span class="eb-en">Guidance &amp; stillness</span> <span class="eb-hi"><span class="eb-dot" aria-hidden="true">·</span> <span class="hi" lang="hi">मार्गदर्शन और शांति</span></span></p>
+      <h2 class="title">VedaVani &amp; Sacred Sound<span class="hi" lang="hi">वेदवाणी और ध्यान संगीत</span></h2>
+      <div class="divider">✦</div>
+    </div>
+    <div class="two">
+      <div class="panel rv">
+        <h3>VedaVani<span class="hi" lang="hi">वेदवाणी</span></h3>
+        <p>An AI guide for questions about a verse, dharma or daily practice. Ask in English, हिन्दी or Hinglish.</p>
+        <div class="langs"><span class="on">Auto</span><span>English</span><span class="hi" lang="hi">हिन्दी</span><span>Hinglish</span></div>
+        <div class="chat">
+          <div class="bubble q">What can I do when my mind wanders?</div>
+          <div class="bubble a">Notice where it went, then gently bring your attention back. Each return is part of the practice.<small>Reflection · Bhagavad Gita 6.26</small></div>
+        </div>
+        <p class="note">AI receives recent questions. Please avoid private details.</p>
+      </div>
+      <div class="panel rv">
+        <h3>Meditation Music<span class="hi" lang="hi">ध्यान संगीत</span></h3>
+        <p>Nine ambient tracks for meditation and Jaap, with volume and a sleep timer. Nothing plays until you press play.</p>
+        <div class="wave" aria-hidden="true"><i style="height:30%"></i><i style="height:60%;animation-delay:.1s"></i><i style="height:45%;animation-delay:.2s"></i><i style="height:80%;animation-delay:.3s"></i><i style="height:55%;animation-delay:.4s"></i><i style="height:95%;animation-delay:.5s"></i><i style="height:40%;animation-delay:.6s"></i><i style="height:70%;animation-delay:.7s"></i><i style="height:50%;animation-delay:.8s"></i><i style="height:85%;animation-delay:.9s"></i><i style="height:35%;animation-delay:1s"></i><i style="height:65%;animation-delay:1.1s"></i><i style="height:48%;animation-delay:1.2s"></i><i style="height:75%;animation-delay:1.3s"></i></div>
+        <div class="tracks"><span><i></i>Lotus Dawn</span><span><i></i>Temple Bells</span><span><i></i>Evening Stillness</span><span><i></i>Bamboo Breeze</span><span><i></i>Moonlit Drone</span><span><i></i>Himalayan Bowls</span><span><i></i>River Strings</span><span><i></i>Monsoon Veil</span><span><i></i>Starlight Chimes</span></div>
+        <div class="timer"><span>Timer: Off</span><span>5 min</span><span>15 min</span><span>30 min</span><span>Optional bells</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="technology" style="background:#F6EEDA">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow"><span class="eb-en">Technology with purity</span> <span class="eb-hi"><span class="eb-dot" aria-hidden="true">·</span> <span class="hi" lang="hi">तकनीक, शुद्ध भाव के साथ</span></span></p>
+      <h2 class="title">Modern tools, a quiet practice<span class="hi" lang="hi">आधुनिक साधन, शांत साधना</span></h2>
+      <div class="divider">✦</div>
+      <p>Technology stays in the background, so attention stays on the practice.</p>
+    </div>
+    <div class="tech">
+      <div class="t rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div><h4>Every screen size<span class="hi" lang="hi">फ़ोन, टैबलेट और डेस्कटॉप</span></h4><p>A mobile-first web app with bottom tabs on the phone, and a wider layout on tablet and desktop browsers.</p></div>
+      <div class="t rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 3a9 9 0 1 0 9 9c-4.5 0-9-4.5-9-9z"/></svg></div><h4>Calculated Panchang<span class="hi" lang="hi">गणना किया पंचांग</span></h4><p>Approximate Lahiri calculations with Astronomy Engine, for 20 cities from Gurugram to New York, in local time.</p></div>
+      <div class="t rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg></div><h4>Your practice, on your device<span class="hi" lang="hi">आपका अभ्यास आपके डिवाइस पर</span></h4><p>History, journal and saved passages stay in your browser. Export, restore or clear them in Profile.</p></div>
+      <div class="t rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg></div><h4>Reading your way<span class="hi" lang="hi">अपनी सुविधानुसार पाठ</span></h4><p>In Hanumant, set the text size from A- to A++, switch card or full-text view, and choose Hindi or English.</p></div>
+      <div class="t rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 12h3l2-5 3 10 3-8 2 3h3"/></svg></div><h4>Gentle motion<span class="hi" lang="hi">सहज गति</span></h4><p>Soft animations that switch off when your device asks for reduced motion.</p></div>
+      <div class="t rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="m16 9.5 4 5M20 9.5l-4 5"/></svg></div><h4>No forced audio<span class="hi" lang="hi">ध्वनि आपकी इच्छा से</span></h4><p>Music, voice and bells start only when you choose. Transition bells are off until you turn them on.</p></div>
+      <div class="t rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 4v8l5 3"/></svg></div><h4>Focus mode<span class="hi" lang="hi">एकाग्र दृष्टि</span></h4><p>Dim the Sadhana screen for a quieter sitting. Hanumant also offers a light and a dark mode.</p></div>
+      <div class="t rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 5.5h16v10H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg></div><h4>Three languages<span class="hi" lang="hi">तीन भाषाएँ</span></h4><p>Ask VedaVani in English, हिन्दी or Hinglish, and read Hanumant in Hindi or English.</p></div>
+    </div>
+    <p class="note" style="text-align:center;margin-top:18px">A note on privacy: practice data stays on your device, but questions to VedaVani are sent to the AI service, and scripture searches are sent to Viśvarūpa. Please leave out personal details.</p>
+  </div>
+</section>
+
+<section class="sec" id="authenticity">
+  <div class="wrap">
+    <div class="auth rv">
+      <div class="inner">
+        <p class="eyebrow"><span class="eb-en">Scripture authenticity</span> <span class="eb-hi"><span class="eb-dot" aria-hidden="true">·</span> <span class="hi" lang="hi">शास्त्रों की प्रामाणिकता</span></span></p>
+        <h2 class="title" style="font-size:clamp(30px,7.5vw,44px)">Texts kept as they are handed down<span class="hi" lang="hi">मूल पाठ, परंपरा के अनुसार</span></h2>
+        <p style="margin:12px 0 0;color:#4d3d27">PadmaBodh does not present AI-written verses as scripture. Where texts have been compared with established editions, the edition and any differences are recorded.</p>
+        <div class="src">
+          <div><b>Shri Hanuman Chalisa</b><span>Compared with Gita Press, Gorakhpur (code 1094) and Sanskrit Documents; the chaupai 23 variant (सम्हारो / संहारो) is noted.</span></div>
+          <div><b>Hanuman Bahuk</b><span>Gita Press, Gorakhpur (code 112), 44 padas; the 1881 Naval Kishore edition prints 58.<span class="soon">Coming soon</span></span></div>
+          <div><b>Dwadash Nam</b><span>Sanskrit Documents, Śrī Āñjaneya Dvādaśanāma Stotram; variant readings noted.</span></div>
+          <div><b>Reading Room English</b><span>Swami Swarupananda’s Bhagavad Gita translation (1909), public domain.<span class="soon">Coming soon</span></span></div>
+        </div>
+        <p class="note">Bajrang Baan, Hanumanashtak and Aarti follow the popular texts already in the library; printed editions can differ slightly.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="close">
+  <div class="art" aria-hidden="true"></div>
+  <div class="wrap">
+    <img src="assets/images/img-41-e6c9c4da33.webp" alt="PadmaBodh round logo, dark">
+    <div class="sk" lang="sa">॥ योगः कर्मसु कौशलम् ॥</div>
+    <h2>Begin your Sadhana today</h2>
+    <p class="hi" lang="hi">आज से अपनी साधना आरंभ करें — एक छोटा अभ्यास, हर दिन।</p>
+    <div class="cta"><a class="btn btn-night" href="https://padmabodh.vercel.app/app">Open PadmaBodh →</a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <div class="logos"><img src="assets/images/img-41-e6c9c4da33.webp" width="64" height="64" alt="PadmaBodh"><img src="assets/images/img-42-34bcae98b0.webp" width="48" height="48" alt="Hanumat"></div>
+      <div class="han-foot" style="margin-top:10px">Hanumat — by PadmaBodh</div>
+      <small>PadmaBodh · Ancient Wisdom. Intelligent Guidance. · <span class="hi" lang="hi">ज्ञान से आत्मबोध तक</span></small>
+    </div>
+    <div class="lk">
+      <a href="https://padmabodh.vercel.app/app">Open app</a>
+      <a href="https://padmabodh.vercel.app/hanumant/">Hanumant Sadhna</a>
+      <a href="https://padmabodh.vercel.app/#faq">Privacy &amp; FAQ</a>
+      <a href="#top">Back to top</a>
+    </div>
+  </div>
+</footer>
+
+<script type="application/json" id="dishabodh-db">{"title": "DishaBodh Vastu database", "subtitle": "Traditional Vastu guidance compiled for the DishaBodh compass demo on the PadmaBodh landing page", "version": "1.0", "compiled": "2026-12-29", "disclaimer": "This is traditional Vastu guidance, offered for reflection and cultural interest only. Vastu interpretations differ between schools and regions, and nothing here is a promise of any result or a substitute for professional architectural, structural, electrical or safety advice. Always follow building codes, ventilation and safety requirements.", "conventions": {"degree_system": "Compass degrees, clockwise from North. Each of the 16 directions spans 22.5 degrees, and North is centred on 0 degrees.", "range_note": "from_deg is inclusive and to_deg is exclusive. North wraps across 360/0.", "wording": "Entries describe what is traditionally suggested or traditionally avoided."}, "sources": [{"id": "S1", "description": "User-supplied Vastu infographic: Mahavastu key principles, 16 directions drawn on a floor plan"}, {"id": "S2", "description": "User-supplied Vastu infographic: Vastu tips 19 in 1, five tatva, do's and don'ts (Hinglish)"}, {"id": "S3", "description": "User-supplied Vastu infographic: room-wise Vastu guide, five elements (Pancha Mahabhutas), Vastu compass, colours by room"}, {"id": "S4", "description": "User-supplied Vastu infographic: study table Vastu guidelines for students"}, {"id": "S5", "description": "User-supplied Vastu infographic: Vastu mein 5 elements, element, shape and direction for North, East, South, West and South-West"}, {"id": "S6", "description": "User-supplied Vastu infographic: 16 directions myth vs truth, element and colours for North, East, South and West"}, {"id": "S7", "description": "User-supplied Vastu infographic (Hindi): Vastu mein dishayein aur sambandh, 8 directions and relationships"}, {"id": "S8", "description": "User-supplied Vastu infographic: Vastu Shastra complete home guide by direction, with Brahmasthan"}], "excluded_content": ["Fear-based or dosha claims (for example Pitra Dosh, and problems attributed to cut or extended corners) were left out.", "Promises of wealth, health or success were left out or kept only as neutral traditional associations.", "Consultants' names, phone numbers, logos, websites and service lists were left out.", "Tips about specific commercial products were left out."], "directions": [{"code": "N", "name": "North", "deva": "उत्तर", "center_deg": 0, "from_deg": 348.75, "to_deg": 11.25, "range_label": "348.75° – 11.25°", "corner_label_hi": "उत्तर", "kind": "cardinal", "element": "Water (Jal)", "element_deva": "जल", "suggested_uses": ["Main entrance", "Treasury or cash storage", "Living room", "Study room"], "avoid": [], "colours": ["Blue", "White"], "relationships": ["व्यापार (business)", "बड़ी बहन (elder sister)", "पुत्र (son)"], "sources": ["S2", "S3", "S5", "S6", "S7", "S8"]}, {"code": "NNE", "name": "North-Northeast", "deva": "उत्तर-ईशान", "center_deg": 22.5, "from_deg": 11.25, "to_deg": 33.75, "range_label": "11.25° – 33.75°", "kind": "intermediate", "suggested_uses": [], "avoid": [], "colours": [], "relationships": [], "note": "Named on the 16-direction floor plan. The supplied charts give no separate room guidance for this intermediate direction.", "sources": ["S1"]}, {"code": "NE", "name": "Northeast", "deva": "ईशान", "center_deg": 45, "from_deg": 33.75, "to_deg": 56.25, "range_label": "33.75° – 56.25°", "corner_label_hi": "ईशान कोण", "kind": "corner", "element": "Water (Jal)", "element_deva": "जल", "suggested_uses": ["Temple or pooja room", "Balcony or garden", "Underground water tank", "Open space", "Meditation"], "avoid": ["Toilets", "Heavy items or heavy storage", "Clutter", "Kitchen"], "colours": ["White", "Light yellow", "Light blue"], "relationships": ["गुरु (guru)", "शिक्षक (teacher)", "मार्गदर्शन (guidance)"], "sources": ["S2", "S3", "S7", "S8"]}, {"code": "ENE", "name": "East-Northeast", "deva": "पूर्व-ईशान", "center_deg": 67.5, "from_deg": 56.25, "to_deg": 78.75, "range_label": "56.25° – 78.75°", "kind": "intermediate", "suggested_uses": [], "avoid": [], "colours": [], "relationships": [], "note": "Named on the 16-direction floor plan. The supplied charts give no separate room guidance for this intermediate direction.", "sources": ["S1"]}, {"code": "E", "name": "East", "deva": "पूर्व", "center_deg": 90, "from_deg": 78.75, "to_deg": 101.25, "range_label": "78.75° – 101.25°", "corner_label_hi": "पूर्व", "kind": "cardinal", "element": "Air (Vayu) in one chart; Rising Sun in another", "element_deva": "वायु", "suggested_uses": ["Entrance", "Living room", "Pooja room", "Garden", "Guest room", "Dining", "Study room", "Balcony"], "avoid": [], "colours": ["Yellow", "Orange", "Green"], "relationships": ["पिता (father)", "सरकारी संपर्क (contact with authorities)"], "sources": ["S3", "S5", "S6", "S7", "S8"], "variants": [{"topic": "element", "value": "Air (Vayu)", "source": "S5"}, {"topic": "element", "value": "Rising Sun", "source": "S6"}]}, {"code": "ESE", "name": "East-Southeast", "deva": "पूर्व-आग्नेय", "center_deg": 112.5, "from_deg": 101.25, "to_deg": 123.75, "range_label": "101.25° – 123.75°", "kind": "intermediate", "suggested_uses": [], "avoid": [], "colours": [], "relationships": [], "note": "Named on the 16-direction floor plan. The supplied charts give no separate room guidance for this intermediate direction.", "sources": ["S1"]}, {"code": "SE", "name": "Southeast", "deva": "आग्नेय", "center_deg": 135, "from_deg": 123.75, "to_deg": 146.25, "range_label": "123.75° – 146.25°", "corner_label_hi": "आग्नेय कोण", "kind": "corner", "element": "Fire (Agni)", "element_deva": "अग्नि", "suggested_uses": ["Kitchen", "Electric meter", "Generator", "Store room", "Electrical appliances"], "avoid": ["Toilets", "Water features"], "colours": ["Yellow", "Orange", "Red"], "relationships": ["पति / पत्नी (husband / wife)", "प्रेम-संबंध (loving relationships)"], "sources": ["S2", "S3", "S7", "S8"]}, {"code": "SSE", "name": "South-Southeast", "deva": "दक्षिण-आग्नेय", "center_deg": 157.5, "from_deg": 146.25, "to_deg": 168.75, "range_label": "146.25° – 168.75°", "kind": "intermediate", "suggested_uses": [], "avoid": [], "colours": [], "relationships": [], "note": "Named on the 16-direction floor plan. The supplied charts give no separate room guidance for this intermediate direction.", "sources": ["S1"]}, {"code": "S", "name": "South", "deva": "दक्षिण", "center_deg": 180, "from_deg": 168.75, "to_deg": 191.25, "range_label": "168.75° – 191.25°", "corner_label_hi": "दक्षिण", "kind": "cardinal", "element": "Fire (Agni)", "element_deva": "अग्नि", "suggested_uses": ["Staircase", "Study for girls", "Store room", "Toilet", "Storage"], "avoid": ["Large open spaces, traditionally"], "colours": ["Red", "Orange", "Coral"], "relationships": ["शक्ति (strength)", "बड़े भाई (elder brother)"], "sources": ["S3", "S5", "S6", "S7", "S8"], "note": "The complete home guide (S8) lists a study for girls in the South; the study-table chart (S4) lists North-East, East, West or South-West."}, {"code": "SSW", "name": "South-Southwest", "deva": "दक्षिण-नैऋत्य", "center_deg": 202.5, "from_deg": 191.25, "to_deg": 213.75, "range_label": "191.25° – 213.75°", "kind": "intermediate", "suggested_uses": [], "avoid": [], "colours": [], "relationships": [], "note": "Named on the 16-direction floor plan. The supplied charts give no separate room guidance for this intermediate direction.", "sources": ["S1"]}, {"code": "SW", "name": "Southwest", "deva": "नैऋत्य", "center_deg": 225, "from_deg": 213.75, "to_deg": 236.25, "range_label": "213.75° – 236.25°", "corner_label_hi": "नैऋत्य कोण", "kind": "corner", "element": "Earth (Prithvi)", "element_deva": "पृथ्वी", "suggested_uses": ["Master bedroom", "Heavy almirah", "Strong room", "Overhead tank", "Heavy furniture", "Store room"], "avoid": [], "colours": ["Brown", "Beige", "Light green"], "relationships": ["पितृ-सहयोग (support of elders and ancestors)", "स्थायित्व (stability)", "No specific worldly relationship, as the chart notes"], "sources": ["S3", "S5", "S7", "S8"]}, {"code": "WSW", "name": "West-Southwest", "deva": "पश्चिम-नैऋत्य", "center_deg": 247.5, "from_deg": 236.25, "to_deg": 258.75, "range_label": "236.25° – 258.75°", "kind": "intermediate", "suggested_uses": [], "avoid": [], "colours": [], "relationships": [], "note": "Named on the 16-direction floor plan. The supplied charts give no separate room guidance for this intermediate direction.", "sources": ["S1"]}, {"code": "W", "name": "West", "deva": "पश्चिम", "center_deg": 270, "from_deg": 258.75, "to_deg": 281.25, "range_label": "258.75° – 281.25°", "corner_label_hi": "पश्चिम", "kind": "cardinal", "element": "Space (Akash) in two charts", "element_deva": "आकाश", "suggested_uses": ["Overhead water tank", "Dining", "Kitchen (alternative)", "Store", "Toilet", "Children's room", "Study table"], "avoid": [], "colours": ["Grey", "White"], "relationships": ["सहयोगी (associates)", "कारीगर (craftspeople)", "स्टाफ (staff)"], "sources": ["S3", "S5", "S6", "S7", "S8"], "variants": [{"topic": "element", "value": "Space (Akash)", "source": "S5, S6"}, {"topic": "element", "value": "Air (Vayu), where the West is grouped with the North-West air zone", "source": "common Vastu convention; not stated in the supplied charts"}]}, {"code": "WNW", "name": "West-Northwest", "deva": "पश्चिम-वायव्य", "center_deg": 292.5, "from_deg": 281.25, "to_deg": 303.75, "range_label": "281.25° – 303.75°", "kind": "intermediate", "suggested_uses": [], "avoid": [], "colours": [], "relationships": [], "note": "Named on the 16-direction floor plan. The supplied charts give no separate room guidance for this intermediate direction.", "sources": ["S1"]}, {"code": "NW", "name": "Northwest", "deva": "वायव्य", "center_deg": 315, "from_deg": 303.75, "to_deg": 326.25, "range_label": "303.75° – 326.25°", "corner_label_hi": "वायव्य कोण", "kind": "corner", "element": "Air (Vayu)", "element_deva": "वायु", "suggested_uses": ["Bedroom", "Dining room", "Store room", "Parking", "Guest bedroom", "Toilet", "Children's room"], "avoid": [], "colours": ["White", "Light grey", "Cream"], "relationships": ["माता (mother)", "चिकित्सक (physician)"], "sources": ["S3", "S7", "S8"]}, {"code": "NNW", "name": "North-Northwest", "deva": "उत्तर-वायव्य", "center_deg": 337.5, "from_deg": 326.25, "to_deg": 348.75, "range_label": "326.25° – 348.75°", "kind": "intermediate", "suggested_uses": [], "avoid": [], "colours": [], "relationships": [], "note": "Named on the 16-direction floor plan. The supplied charts give no separate room guidance for this intermediate direction.", "sources": ["S1"]}], "centre": {"id": "BRAHMASTHAN", "name": "Brahmasthan", "deva": "ब्रह्मस्थान", "element": "Space (Akash)", "element_deva": "आकाश", "guidance": "The centre of the home is traditionally kept open, light and uncluttered.", "avoid": ["Heavy construction or heavy loads in the centre", "Toilets in the centre"], "sources": ["S3", "S8"]}, "elements": [{"name": "Water", "deva": "जल", "sanskrit": "Jal", "direction": "North-East in the corner map; North in the cardinal charts", "qualities": "Purity, flow, clarity", "sources": ["S2", "S3", "S5", "S6"]}, {"name": "Fire", "deva": "अग्नि", "sanskrit": "Agni", "direction": "South-East in the corner map; South in the cardinal charts", "qualities": "Energy, warmth, transformation", "sources": ["S2", "S3", "S5", "S6"]}, {"name": "Earth", "deva": "पृथ्वी", "sanskrit": "Prithvi", "direction": "South-West", "qualities": "Stability, strength", "sources": ["S2", "S3", "S5"]}, {"name": "Air", "deva": "वायु", "sanskrit": "Vayu", "direction": "North-West in the corner map; East in one cardinal chart", "qualities": "Movement, freshness", "sources": ["S2", "S3", "S5"]}, {"name": "Space", "deva": "आकाश", "sanskrit": "Akash", "direction": "Centre (Brahmasthan) in the corner map; West in the cardinal charts", "qualities": "Openness", "sources": ["S2", "S3", "S5", "S6"]}], "rooms": [{"id": "entrance", "name": "Entrance", "deva": "प्रवेश द्वार", "suggested_directions": ["N", "NE", "E"], "avoid_directions": [], "tips": ["Main door traditionally larger than internal doors", "Well lit and unobstructed", "Keep the entrance clean and clutter-free"], "sources": ["S3", "S8"]}, {"id": "living", "name": "Living room", "deva": "बैठक", "suggested_directions": ["N", "E", "NE"], "avoid_directions": [], "tips": ["Colours: white, cream, pastels", "Furniture traditionally on the South or West walls", "Mirror on the North wall; clock on the North or East wall", "Healthy plants"], "sources": ["S3", "S8"]}, {"id": "kitchen", "name": "Kitchen", "deva": "रसोई", "suggested_directions": ["SE"], "avoid_directions": ["NE", "BRAHMASTHAN"], "tips": ["North-West is listed as an alternative", "Stove in the South-East, traditionally cooking facing East", "Sink kept separate from the stove", "Refrigerator in the South-West or West", "Colours: yellow, orange, red"], "sources": ["S2", "S3", "S8"], "variants": [{"topic": "alternative", "note": "S3 gives North-West as an alternative kitchen location; S8 also lists a kitchen under West."}]}, {"id": "dining", "name": "Dining room", "deva": "भोजन कक्ष", "suggested_directions": ["E", "SE", "W", "NW"], "avoid_directions": ["SW"], "tips": ["Square or rectangular table traditionally preferred over circular or irregular tables", "Colours: beige, peach, cream"], "sources": ["S3", "S8"]}, {"id": "master_bedroom", "name": "Master bedroom", "deva": "मुख्य शयनकक्ष", "suggested_directions": ["SW"], "avoid_directions": [], "tips": ["Bed head traditionally to the South, with East as an alternative", "Avoid sleeping with the head to the North", "Wardrobe in the South, South-West or West", "Colours: brown, beige, light green", "Avoid a mirror facing the bed, and a pooja space inside the bedroom"], "sources": ["S3", "S8"]}, {"id": "children_bedroom", "name": "Children's bedroom", "deva": "बच्चों का कमरा", "suggested_directions": ["W", "NW"], "avoid_directions": [], "tips": ["Bed head to the East or South", "Study table in the East or North-East", "Face East or North while studying", "Colours: green, blue, light yellow"], "sources": ["S3"]}, {"id": "guest_bedroom", "name": "Guest bedroom", "deva": "अतिथि कक्ष", "suggested_directions": ["NW", "E"], "avoid_directions": [], "tips": ["Colours: white, light grey, cream"], "sources": ["S3", "S8"]}, {"id": "bedrooms", "name": "Bedrooms (general)", "deva": "शयनकक्ष", "suggested_directions": ["SW", "NW", "W"], "avoid_directions": [], "tips": ["Not too many plants in the bedroom, traditionally"], "sources": ["S2", "S8"]}, {"id": "study", "name": "Study room", "deva": "अध्ययन कक्ष", "suggested_directions": ["N", "E", "NE"], "avoid_directions": [], "tips": ["Face North or East while studying", "Avoid studying under beams or below toilets"], "sources": ["S3", "S4", "S8"], "variants": [{"topic": "direction", "note": "See variants: study direction differs between S3, S4 and S8."}]}, {"id": "pooja", "name": "Pooja room", "deva": "पूजा कक्ष", "suggested_directions": ["NE", "E"], "avoid_directions": [], "tips": ["Colours: white, light yellow, light blue", "Idols traditionally not placed facing one another", "Keep the pooja space clean"], "sources": ["S2", "S3", "S8"]}, {"id": "toilet", "name": "Bathroom / toilet", "deva": "शौचालय", "suggested_directions": ["W", "NW", "S"], "avoid_directions": ["NE", "SE", "BRAHMASTHAN"], "tips": ["Mirror on the North or East wall", "Avoid sharing a wall with the kitchen or pooja room if possible", "Keep dry and leak-free", "Don't use the space under the stairs as a toilet"], "sources": ["S2", "S3", "S8"]}, {"id": "staircase", "name": "Staircase", "deva": "सीढ़ी", "suggested_directions": ["S", "SW", "W"], "avoid_directions": ["NE", "BRAHMASTHAN"], "tips": ["Space under the stairs traditionally used only for storage"], "sources": ["S3", "S8"]}, {"id": "store", "name": "Store room", "deva": "भंडार", "suggested_directions": ["SW", "W", "S", "NW", "SE"], "avoid_directions": [], "tips": ["Heavy items traditionally stored in the South-West or West"], "sources": ["S3", "S8"]}, {"id": "balcony", "name": "Balcony", "deva": "बालकनी", "suggested_directions": ["N", "E", "NE"], "avoid_directions": ["SW"], "tips": ["Capture morning sunlight", "Avoid storing junk"], "sources": ["S3", "S8"]}, {"id": "water", "name": "Water features and tanks", "deva": "जल स्रोत", "suggested_directions": ["N", "E", "NE"], "avoid_directions": ["SW"], "tips": ["Underground water tank traditionally in the North-East", "Overhead tank listed in the South-West or West in the home guide"], "sources": ["S2", "S3", "S8"], "variants": [{"topic": "overhead tank", "note": "S8 lists an overhead water tank in both the West and the South-West."}]}, {"id": "garden", "name": "Garden and plants", "deva": "बगीचा", "suggested_directions": ["N", "E", "NE"], "avoid_directions": [], "tips": ["Flowering and leafy plants such as jasmine traditionally recommended", "Cactus, thorny plants and bonsai traditionally avoided"], "sources": ["S2", "S3", "S8"]}, {"id": "parking", "name": "Garage / parking", "deva": "पार्किंग", "suggested_directions": ["NW", "W", "S"], "avoid_directions": ["NE"], "tips": ["Easy access to the road"], "sources": ["S3", "S8"]}], "study_table": {"title": "Study table guidance", "directions": ["NE", "E", "W", "SW"], "direction_note": "The study table is traditionally placed facing North-East, East, West or South-West, depending on the student's goals.", "tips": ["Keep the study area well lit, with fresh air and good ventilation.", "Keep only study-related items on the table: books, notebook, laptop and study material.", "Keep the space clean and organised.", "Encourage practice (अभ्यास) and new ideas.", "Use a comfortable chair and a table of the correct height.", "Keep the area neat and free from heavy storage.", "Inspirational quotes, a vision board or a photo of friends may be added.", "Avoid distracting colours or objects."], "sources": ["S4", "S3"]}, "general": {"dos": ["Keep the North-East clean, open and well lit.", "Keep the pooja space clean, traditionally in the North-East.", "Keep the home clean, bright, ventilated and clutter-free.", "Keep plants and greenery, and stay close to nature.", "Keep Tulsi in the North-East.", "Keep the centre (Brahmasthan) open and light.", "Keep entrances well lit and unobstructed.", "Use natural light and ventilation where possible.", "Keep the home peaceful; avoid shouting, quarrels and harsh words."], "donts": ["Avoid clutter or junk in the North-East.", "Avoid heavy items in the North-East.", "Avoid using the toilet space for storage.", "Avoid a dark, dirty or cluttered main entrance.", "Avoid broken or unused items lying around the home.", "Avoid leaking taps.", "Avoid a mirror directly facing the bed.", "Avoid dark colours throughout the home, traditionally."], "principles": ["Prefer square or rectangular plots.", "Keep the centre (Brahmasthan) open and uncluttered.", "Maintain good daylight and ventilation.", "Keep the home clean and clutter-free.", "Use natural materials where possible.", "Separate fire (stove) and water (sink) areas.", "Balance the five elements."], "sources": ["S2", "S3", "S8"]}, "variants": [{"topic": "Element and direction mapping", "positions": [{"system": "Five-element corner map (Pancha Mahabhuta)", "map": {"North-East": "Water", "South-East": "Fire", "South-West": "Earth", "North-West": "Air", "Centre (Brahmasthan)": "Space"}, "sources": ["S3"]}, {"system": "Cardinal-direction element chart", "map": {"North": "Water", "East": "Air (Vayu)", "South": "Fire", "West": "Space (Akash)", "South-West": "Earth (Prithvi)"}, "sources": ["S5"]}, {"system": "16-direction myth vs truth chart", "map": {"North": "Water", "East": "Rising Sun", "South": "Fire", "West": "Space"}, "sources": ["S6"]}], "note": "West is Space in S5 and S6, while the common corner map places Space at the centre and Air in the North-West. East is Air in S5 but Rising Sun in S6. Both readings are recorded rather than choosing one."}, {"topic": "Study direction", "positions": [{"system": "Study room guide", "value": "North, East or North-East; face North or East", "sources": ["S3"]}, {"system": "Study table guide", "value": "North-East, East, West or South-West, depending on goals", "sources": ["S4"]}, {"system": "Complete home guide", "value": "North for a study room; South listed as study for girls", "sources": ["S8"]}]}, {"topic": "Overhead water tank", "positions": [{"system": "Complete home guide", "value": "Listed under both West and South-West", "sources": ["S8"]}]}, {"topic": "Kitchen alternative", "positions": [{"system": "Room-wise guide", "value": "South-East best, North-West alternative", "sources": ["S3"]}, {"system": "Complete home guide", "value": "South-East; kitchen also listed under West", "sources": ["S8"]}]}]}</script>
+<script>
+(function(){
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els = document.querySelectorAll('.rv');
+  if (reduce || !('IntersectionObserver' in window)) { els.forEach(function(e){e.classList.add('in')}); return; }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){ if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+  }, {threshold: 0.12, rootMargin: '0px 0px -6% 0px'});
+  els.forEach(function(e){ io.observe(e); });
+})();
+</script>
+<script>/* rolling digits: calm, bounce-free odometer for the compass degrees and the jaap count */
+(function(){
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function build(el, digits){
+    el.innerHTML = '';
+    for (var i = 0; i < digits; i++) {
+      var d = document.createElement('span'); d.className = 'rd';
+      var st = document.createElement('span'); st.className = 'rs';
+      for (var k = 0; k < 10; k++) { var it = document.createElement('i'); it.textContent = String(k); st.appendChild(it); }
+      d.appendChild(st); el.appendChild(d);
+    }
+    el._digits = digits;
+  }
+  function set(el, value, animate){
+    if (!el) return;
+    var v = String(Math.max(0, Math.round(value)));
+    if (el._digits !== v.length) build(el, v.length);
+    var strips = el.querySelectorAll('.rs');
+    for (var i = 0; i < v.length; i++) {
+      if (animate === false || reduce) strips[i].style.transition = 'none';
+      else strips[i].style.transition = '';
+      strips[i].style.transform = 'translateY(-' + v[i] + 'em)';
+    }
+    el.dataset.value = v;
+  }
+  window.PBRoll = { set: set };
+  document.querySelectorAll('.roll[data-roll]').forEach(function(el){ set(el, +el.dataset.roll, false); });
+  document.querySelectorAll('.n[data-roll]').forEach(function(el){
+    var target = +el.dataset.roll, from = +(el.dataset.rollFrom || 0);
+    var r = document.createElement('span'); r.className = 'roll'; r.setAttribute('aria-hidden','true');
+    var sr = document.createElement('span'); sr.className = 'sr'; sr.textContent = String(target);
+    el.textContent = ''; el.appendChild(r); el.appendChild(sr);
+    set(r, reduce ? target : from, false);
+    if (reduce || !('IntersectionObserver' in window)) { set(r, target, false); return; }
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { setTimeout(function(){ set(r, target, true); }, 250); io.disconnect(); } }); }, {threshold: 0.6});
+    io.observe(el);
+  });
+})();
+
+
+(function(){
+  var DB;
+  try { DB = JSON.parse(document.getElementById('dishabodh-db').textContent); } catch(e){ return; }
+  var DIRS = DB.directions;
+  var byCode = {}; DIRS.forEach(function(d){ byCode[d.code] = d; });
+  var roomName = {}; DB.rooms.forEach(function(r){ roomName[r.id] = r.name; });
+  function norm(a){ a = a % 360; return a < 0 ? a + 360 : a; }
+  function dirFor(h){ h = norm(h); var i = Math.floor(norm(h + 11.25) / 22.5) % 16; return DIRS[i]; }
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function list(a){ return a && a.length ? esc(a.join(', ')) : ''; }
+
+  /* ---------- ticks ---------- */
+  var g = document.getElementById('dbcTickG');
+  if (g) {
+    var s = '';
+    for (var k = 0; k < 72; k++) {
+      var a = k * 5, r1 = k % 9 === 0 ? 176 : (k % 3 === 0 ? 180 : 183), r2 = 188;
+      var rad = (a - 90) * Math.PI / 180;
+      s += '<line class="' + (k % 9 === 0 ? 'maj' : '') + '" x1="' + (200 + r1 * Math.cos(rad)).toFixed(1) + '" y1="' + (200 + r1 * Math.sin(rad)).toFixed(1) + '" x2="' + (200 + r2 * Math.cos(rad)).toFixed(1) + '" y2="' + (200 + r2 * Math.sin(rad)).toFixed(1) + '" stroke-width="' + (k % 9 === 0 ? 1.6 : 0.8) + '"/>';
+    }
+    g.innerHTML = s;
+  }
+
+  /* ---------- compass state ---------- */
+  var rotor = document.getElementById('dbcRotor');
+  var dialbox = document.getElementById('dbcDialbox');
+  var degEl = document.getElementById('dbcDeg');
+  var codeEl = document.getElementById('dbcCode');
+  var devaEl = document.getElementById('dbcDeva');
+  var nameEl = document.getElementById('dbcName');
+  var modeEl = document.getElementById('dbcMode');
+  var statusEl = document.getElementById('dbcStatus');
+  var slider = document.getElementById('dbcSlider');
+  var sliderOut = document.getElementById('dbcSliderOut');
+  var chips = document.getElementById('dbcChips');
+  var card = document.getElementById('dbcCard');
+  var enableBtn = document.getElementById('dbcEnable');
+  var manualBtn = document.getElementById('dbcManual');
+  var secureEl = document.getElementById('dbcSecure');
+
+  var target = 45;       // latest heading we want to show
+  var shown = 45;        // smoothed, continuous angle (may go outside 0..360)
+  var rotShown = -45;    // continuous rotor angle
+  var mode = 'manual';   // manual | live
+  var lastCode = null;
+  var raf = null;
+
+  DIRS.forEach(function(d){
+    var b = document.createElement('button');
+    b.type = 'button'; b.textContent = d.code; b.dataset.code = d.code;
+    b.setAttribute('aria-pressed', 'false');
+    b.setAttribute('aria-label', d.name + ' (' + d.deva + ')');
+    b.title = d.name;
+    b.addEventListener('click', function(){ setManual(d.center_deg, 'Direction chosen: ' + d.name + '.'); });
+    chips.appendChild(b);
+  });
+
+  function roomsFor(code){
+    var sug = [], av = [];
+    DB.rooms.forEach(function(r){
+      if (r.suggested_directions.indexOf(code) >= 0) sug.push(r.name);
+      if (r.avoid_directions.indexOf(code) >= 0) av.push(r.name);
+    });
+    return {sug: sug, av: av};
+  }
+
+  function cardHTML(d){
+    var rf = roomsFor(d.code);
+    var h = '<h4>' + esc(d.code) + ' · ' + esc(d.name) + ' <span class="sk" lang="hi">' + esc(d.deva) + '</span></h4>';
+    h += '<div class="meta">Compass range ' + esc(d.range_label) + (d.kind === 'intermediate' ? ' · intermediate direction' : '') + '</div><dl>';
+    if (d.element) h += '<dt>Element</dt><dd>' + esc(d.element) + (d.element_deva ? ' · <span class="hi" lang="hi">' + esc(d.element_deva) + '</span>' : '') + '</dd>';
+    var uses = d.suggested_uses.length ? d.suggested_uses : rf.sug;
+    if (uses.length) h += '<dt>Traditionally suggested</dt><dd>' + list(uses) + '</dd>';
+    var avoid = d.avoid.concat(rf.av.filter(function(x){ return d.avoid.join(' ').indexOf(x) < 0; }));
+    if (avoid.length) h += '<dt>Traditionally avoided</dt><dd>' + list(avoid) + '</dd>';
+    if (d.colours.length) h += '<dt>Colours</dt><dd>' + list(d.colours) + '</dd>';
+    if (d.relationships.length) h += '<dt>Relationships</dt><dd><span class="hi" lang="hi">' + list(d.relationships) + '</span></dd>';
+    if (d.kind === 'intermediate') {
+      var near = [];
+      DIRS.forEach(function(o){ if (o.kind !== 'intermediate') { var diff = Math.abs(((o.center_deg - d.center_deg + 540) % 360) - 180); if (Math.abs(diff - 22.5) < 0.01) near.push(o); } });
+      h += '<dt>Between</dt><dd>' + near.map(function(o){ return esc(o.name + ' (' + o.deva + ')'); }).join(' and ') + '</dd>';
+      if (!uses.length) h += '<dt>Guidance</dt><dd>The supplied charts name this direction but give no separate room guidance; see the neighbouring directions.</dd>';
+    }
+    h += '</dl>';
+    if (d.variants) h += '<p class="var">Traditions differ: ' + d.variants.map(function(v){ return esc(v.value); }).join(' / ') + '.</p>';
+    if (d.note) h += '<p class="var">' + esc(d.note) + '</p>';
+    return h;
+  }
+
+  function render(angle){
+    var h = norm(angle);
+    var d = dirFor(h);
+    var degNow = Math.round(h) % 360;
+    if (!degEl.querySelector('.roll')) { degEl.innerHTML = '<span class="roll" data-roll="45" aria-hidden="true"></span><span class="roll-sfx" aria-hidden="true">°</span><span class="sr" id="dbcDegTxt">45°</span>'; }
+    if (window.PBRoll) { window.PBRoll.set(degEl.querySelector('.roll'), degNow); var dt = document.getElementById('dbcDegTxt'); if (dt) dt.textContent = degNow + '°'; }
+    else degEl.textContent = degNow + '°';
+    if (d.code !== lastCode) {
+      lastCode = d.code;
+      codeEl.textContent = d.code; devaEl.textContent = d.deva; nameEl.textContent = d.name;
+      card.innerHTML = cardHTML(d);
+      card.dataset.code = d.code;
+      Array.prototype.forEach.call(chips.children, function(b){ b.setAttribute('aria-pressed', b.dataset.code === d.code ? 'true' : 'false'); });
+    }
+    slider.value = String(Math.round(h) % 360);
+    sliderOut.textContent = (Math.round(h) % 360) + '°';
+    // rotor: continuous shortest path to -h
+    var want = -h;
+    var diff = ((want - rotShown + 540) % 360) - 180;
+    rotShown += diff;
+    rotor.style.transform = 'rotate(' + rotShown.toFixed(2) + 'deg)';
+    window.__dbc = {heading: h, code: d.code, mode: mode, target: norm(target)};
+  }
+
+  function tick(){
+    var diff = ((target - shown + 540) % 360) - 180;
+    if (Math.abs(diff) < 0.05) { shown = target; render(shown); raf = null; return; }
+    shown += diff * 0.18;
+    render(shown);
+    raf = requestAnimationFrame(tick);
+  }
+  function kick(){ if (raf == null) raf = requestAnimationFrame(tick); }
+
+  function setManual(h, msg){
+    if (mode === 'live') stopLive('Manual mode: drag the dial, move the slider, or tap a direction.');
+    target = norm(h);
+    if (msg) statusEl.textContent = msg;
+    kick();
+  }
+
+  slider.addEventListener('input', function(){ setManual(parseFloat(slider.value), 'Manual mode: slider set to ' + slider.value + '°.'); });
+
+  /* drag */
+  var dragging = false, lastA = 0, dragHeading = 0;
+  function angleAt(ev){
+    var r = dialbox.getBoundingClientRect();
+    return Math.atan2(ev.clientY - (r.top + r.height / 2), ev.clientX - (r.left + r.width / 2)) * 180 / Math.PI;
+  }
+  dialbox.addEventListener('pointerdown', function(ev){
+    dragging = true; lastA = angleAt(ev); dragHeading = norm(target);
+    if (mode === 'live') stopLive('Manual mode: drag the dial, move the slider, or tap a direction.');
+    try { dialbox.setPointerCapture(ev.pointerId); } catch(e){}
+    ev.preventDefault();
+  });
+  dialbox.addEventListener('pointermove', function(ev){
+    if (!dragging) return;
+    var a = angleAt(ev);
+    var delta = ((a - lastA + 540) % 360) - 180;
+    lastA = a;
+    // dragging the dial clockwise turns the dial; the facing direction moves anticlockwise
+    dragHeading = norm(dragHeading - delta);
+    target = dragHeading;
+    statusEl.textContent = 'Manual mode: dial turned by hand.';
+    kick();
+  });
+  function endDrag(){ dragging = false; }
+  dialbox.addEventListener('pointerup', endDrag);
+  dialbox.addEventListener('pointercancel', endDrag);
+
+  /* ---------- sensors ---------- */
+  var listening = null, gotReading = false, timeoutId = null, absSeen = false;
+  function screenAngle(){
+    if (screen.orientation && typeof screen.orientation.angle === 'number') return screen.orientation.angle;
+    if (typeof window.orientation === 'number') return window.orientation;
+    return 0;
+  }
+  window.PadmaBodhCompass = {
+    headingFromEvent: function(e){
+      if (typeof e.webkitCompassHeading === 'number' && !isNaN(e.webkitCompassHeading)) {
+        // iOS: heading of the top of the device; adjust for landscape UI rotation
+        return {h: norm(e.webkitCompassHeading + screenAngle()), src: 'ios'};
+      }
+      if (typeof e.alpha === 'number' && e.alpha !== null) {
+        var h = 360 - e.alpha;
+        if (typeof e.webkitCompassAccuracy === 'number' && e.webkitCompassAccuracy < 0) return null;
+        return {h: norm(h + screenAngle()), src: e.absolute ? 'absolute' : 'relative', absolute: e.absolute === true || e.type === 'deviceorientationabsolute'};
+      }
+      return null;
+    },
+    directionFor: function(h){ return dirFor(h).code; },
+    state: function(){ return {mode: mode, target: norm(target), shown: norm(shown), listening: listening}; }
+  };
+
+  function onOrient(e){
+    var r = window.PadmaBodhCompass.headingFromEvent(e);
+    if (!r) return;
+    var isIOS = r.src === 'ios';
+    if (!isIOS && e.type === 'deviceorientation' && absSeen) return;          // prefer absolute readings
+    if (!isIOS && e.type === 'deviceorientationabsolute') absSeen = true;
+    statusEl.dataset.relative = (!isIOS && e.absolute !== true && e.type !== 'deviceorientationabsolute') ? '1' : '';
+    gotReading = true;
+    target = r.h;
+    if (mode !== 'live') {
+      mode = 'live';
+      modeEl.textContent = 'Live compass'; modeEl.classList.add('live');
+      manualBtn.hidden = false;
+      enableBtn.textContent = 'Compass on';
+    }
+    statusEl.textContent = (statusEl.dataset.relative === '1' && r.src === 'relative')
+      ? 'Live, but this device reports a relative heading, so North may be offset. Use manual mode if it looks wrong.'
+      : 'Live compass: hold the phone flat and turn.';
+    kick();
+  }
+
+  function startListening(){
+    listening = 'both';
+    absSeen = false;
+    window.addEventListener('deviceorientationabsolute', onOrient, true);
+    window.addEventListener('deviceorientation', onOrient, true);
+    gotReading = false;
+    statusEl.textContent = 'Waiting for the compass sensor…';
+    clearTimeout(timeoutId);
+    timeoutId = setTimeout(function(){
+      if (!gotReading) {
+        stopLive('No compass sensor reading received. Manual mode: drag the dial, move the slider, or tap a direction.');
+      }
+    }, 3000);
+  }
+  function stopLive(msg){
+    if (listening) { window.removeEventListener('deviceorientationabsolute', onOrient, true); window.removeEventListener('deviceorientation', onOrient, true); }
+    listening = null;
+    clearTimeout(timeoutId);
+    mode = 'manual';
+    modeEl.textContent = 'Manual mode'; modeEl.classList.remove('live');
+    manualBtn.hidden = true;
+    enableBtn.textContent = 'Enable compass';
+    if (msg) statusEl.textContent = msg;
+    render(shown);
+  }
+  manualBtn.addEventListener('click', function(){ stopLive('Manual mode: drag the dial, move the slider, or tap a direction.'); });
+
+  enableBtn.addEventListener('click', function(){
+    if (mode === 'live') return;
+    if (!window.isSecureContext) {
+      statusEl.textContent = 'This page is not in a secure context, so the browser blocks motion sensors. Open it over HTTPS. Manual mode is available.';
+      return;
+    }
+    if (!('DeviceOrientationEvent' in window)) {
+      statusEl.textContent = 'This browser has no orientation sensor. Manual mode: drag the dial, move the slider, or tap a direction.';
+      return;
+    }
+    if (typeof DeviceOrientationEvent.requestPermission === 'function') {
+      DeviceOrientationEvent.requestPermission().then(function(res){
+        if (res === 'granted') startListening();
+        else statusEl.textContent = 'Compass permission was declined. Manual mode: drag the dial, move the slider, or tap a direction.';
+      }).catch(function(){
+        statusEl.textContent = 'Compass permission could not be requested. Manual mode is available.';
+      });
+    } else {
+      startListening();
+    }
+  });
+
+  if (!window.isSecureContext) {
+    secureEl.textContent = 'This page is open without HTTPS (for example as a local file), so the browser may block motion sensors. Manual mode works everywhere; the live compass needs HTTPS hosting.';
+  } else if (!('DeviceOrientationEvent' in window)) {
+    secureEl.textContent = 'No orientation sensor detected on this device. Use the slider, drag the dial, or tap a direction.';
+  }
+
+  render(shown);
+
+  /* ---------- guide browser ---------- */
+  var q = document.getElementById('dbgQ');
+  var selDir = document.getElementById('dbgDir');
+  var selRoom = document.getElementById('dbgRoom');
+  var results = document.getElementById('dbgResults');
+  var count = document.getElementById('dbgCount');
+  var tab = 'directions';
+  DIRS.forEach(function(d){ var o = document.createElement('option'); o.value = d.code; o.textContent = d.code + ' · ' + d.name + ' · ' + d.deva; selDir.appendChild(o); });
+  var oc = document.createElement('option'); oc.value = 'BRAHMASTHAN'; oc.textContent = 'Centre · Brahmasthan · ब्रह्मस्थान'; selDir.appendChild(oc);
+  DB.rooms.forEach(function(r){ var o = document.createElement('option'); o.value = r.id; o.textContent = r.name + ' · ' + r.deva; selRoom.appendChild(o); });
+
+  function dname(c){ return c === 'BRAHMASTHAN' ? 'Brahmasthan (centre)' : (byCode[c] ? byCode[c].name + ' (' + c + ')' : c); }
+  function match(text, needle){ return !needle || text.toLowerCase().indexOf(needle) >= 0; }
+
+  function dirItem(d){
+    var rf = roomsFor(d.code);
+    var h = '<article class="dbg-item"><h4><span class="code">' + esc(d.code) + '</span>' + esc(d.name) + ' <span class="sk" lang="hi">' + esc(d.deva) + '</span></h4>';
+    h += '<div class="meta">' + esc(d.range_label) + ' · centred on ' + d.center_deg + '°' + (d.element ? ' · Element: ' + esc(d.element) : '') + '</div><dl>';
+    var uses = d.suggested_uses.length ? d.suggested_uses : rf.sug;
+    if (uses.length) h += '<dt>Suggested</dt><dd>' + list(uses) + '</dd>';
+    var avoid = d.avoid.concat(rf.av.filter(function(x){ return d.avoid.join(' ').indexOf(x) < 0; }));
+    if (avoid.length) h += '<dt>Avoid</dt><dd>' + list(avoid) + '</dd>';
+    if (d.colours.length) h += '<dt>Colours</dt><dd>' + list(d.colours) + '</dd>';
+    if (d.relationships.length) h += '<dt>Relationships</dt><dd><span class="hi" lang="hi">' + list(d.relationships) + '</span></dd>';
+    if (d.note) h += '<dt>Note</dt><dd>' + esc(d.note) + '</dd>';
+    if (d.variants) h += '<dt>Variants</dt><dd>' + d.variants.map(function(v){ return esc(v.value); }).join(' / ') + '</dd>';
+    h += '</dl></article>';
+    return h;
+  }
+  function roomItem(r){
+    var h = '<article class="dbg-item"><h4>' + esc(r.name) + ' <span class="sk" lang="hi">' + esc(r.deva) + '</span></h4><dl>';
+    h += '<dt>Suggested</dt><dd>' + r.suggested_directions.map(dname).map(esc).join(', ') + '</dd>';
+    if (r.avoid_directions.length) h += '<dt>Avoid</dt><dd>' + r.avoid_directions.map(dname).map(esc).join(', ') + '</dd>';
+    h += '</dl>';
+    if (r.tips.length) h += '<ul>' + r.tips.map(function(t){ return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>';
+    if (r.variants) h += '<p class="meta">' + r.variants.map(function(v){ return esc(v.note); }).join(' ') + '</p>';
+    return h + '</article>';
+  }
+  function draw(){
+    var needle = (q.value || '').trim().toLowerCase();
+    var fd = selDir.value, fr = selRoom.value;
+    var html = '', n = 0;
+    results.classList.toggle('dirs', tab === 'directions');
+    if (tab === 'directions') {
+      var items = DIRS.filter(function(d){
+        if (fd && fd !== d.code) return false;
+        if (fd === 'BRAHMASTHAN') return false;
+        if (fr) {
+          var r = DB.rooms.filter(function(x){ return x.id === fr; })[0];
+          var inRoom = r && (r.suggested_directions.indexOf(d.code) >= 0 || r.avoid_directions.indexOf(d.code) >= 0);
+          var inUses = r && d.suggested_uses.join(' ').toLowerCase().indexOf(r.name.split(' ')[0].toLowerCase()) >= 0;
+          if (!inRoom && !inUses) return false;
+        }
+        var txt = [d.code, d.name, d.deva, d.element || '', d.suggested_uses.join(' '), d.avoid.join(' '), d.colours.join(' '), d.relationships.join(' '), roomsFor(d.code).sug.join(' ')].join(' ');
+        return match(txt, needle);
+      });
+      html = items.map(dirItem).join(''); n = items.length;
+      if ((!fd || fd === 'BRAHMASTHAN') && !fr) {
+        var c = DB.centre;
+        if (match([c.name, c.deva, c.guidance, c.element].join(' '), needle)) {
+          html += '<article class="dbg-item"><h4><span class="code">◎</span>' + esc(c.name) + ' <span class="sk" lang="sa">' + esc(c.deva) + '</span></h4><div class="meta">Centre · Element: ' + esc(c.element) + '</div><p style="margin:6px 0 0">' + esc(c.guidance) + '</p><dl><dt>Avoid</dt><dd>' + list(c.avoid) + '</dd></dl></article>';
+          n++;
+        }
+      }
+    } else if (tab === 'rooms') {
+      var rs = DB.rooms.filter(function(r){
+        if (fr && r.id !== fr) return false;
+        if (fd && r.suggested_directions.indexOf(fd) < 0 && r.avoid_directions.indexOf(fd) < 0) return false;
+        return match([r.name, r.deva, r.tips.join(' '), r.suggested_directions.map(dname).join(' ')].join(' '), needle);
+      });
+      html = rs.map(roomItem).join(''); n = rs.length;
+      var st = DB.study_table;
+      if ((!fr || fr === 'study') && (!fd || st.directions.indexOf(fd) >= 0) && match(st.title + ' ' + st.tips.join(' '), needle)) {
+        html += '<article class="dbg-item"><h4>' + esc(st.title) + ' <span class="sk" lang="hi">अध्ययन मेज़</span></h4><p style="margin:6px 0 0">' + esc(st.direction_note) + '</p><ul>' + st.tips.map(function(t){ return '<li>' + esc(t) + '</li>'; }).join('') + '</ul></article>';
+        n++;
+      }
+    } else if (tab === 'elements') {
+      var es = DB.elements.filter(function(e){ return match([e.name, e.deva, e.direction, e.qualities].join(' '), needle); });
+      html = es.map(function(e){ return '<article class="dbg-item"><h4>' + esc(e.name) + ' <span class="sk" lang="sa">' + esc(e.deva) + '</span></h4><dl><dt>Direction</dt><dd>' + esc(e.direction) + '</dd><dt>Qualities</dt><dd>' + esc(e.qualities) + '</dd></dl></article>'; }).join('');
+      n = es.length;
+    } else {
+      var G = DB.general;
+      var dos = G.dos.filter(function(t){ return match(t, needle); });
+      var donts = G.donts.filter(function(t){ return match(t, needle); });
+      var pr = G.principles.filter(function(t){ return match(t, needle); });
+      html = '<div class="dbg-two"><article class="dbg-item"><h4>Do\'s <span class="sk" lang="hi">करें</span></h4><ul>' + dos.map(function(t){ return '<li>' + esc(t) + '</li>'; }).join('') + '</ul></article>' +
+             '<article class="dbg-item"><h4>Don\'ts <span class="sk" lang="hi">न करें</span></h4><ul>' + donts.map(function(t){ return '<li>' + esc(t) + '</li>'; }).join('') + '</ul></article></div>' +
+             '<article class="dbg-item" style="margin-top:10px"><h4>Basic principles</h4><ul>' + pr.map(function(t){ return '<li>' + esc(t) + '</li>'; }).join('') + '</ul></article>';
+      n = dos.length + donts.length + pr.length;
+    }
+    results.innerHTML = html || '<p class="dbg-count">No matching guidance. Try another word or reset the filters.</p>';
+    count.textContent = n + (n === 1 ? ' result' : ' results');
+  }
+  [q, selDir, selRoom].forEach(function(el){ el.addEventListener('input', draw); el.addEventListener('change', draw); });
+  document.getElementById('dbgReset').addEventListener('click', function(){ q.value = ''; selDir.value = ''; selRoom.value = ''; draw(); });
+  Array.prototype.forEach.call(document.querySelectorAll('.dbg-tabs button'), function(b){
+    b.addEventListener('click', function(){
+      tab = b.dataset.tab;
+      Array.prototype.forEach.call(document.querySelectorAll('.dbg-tabs button'), function(x){ x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
+      draw();
+    });
+  });
+  document.getElementById('dbgVariants').innerHTML = DB.variants.map(function(v){
+    return '<h5>' + esc(v.topic) + '</h5><ul>' + v.positions.map(function(p){
+      var val = p.map ? Object.keys(p.map).map(function(k){ return k + ': ' + p.map[k]; }).join('; ') : p.value;
+      return '<li><b>' + esc(p.system) + ':</b> ' + esc(val) + '</li>';
+    }).join('') + '</ul>' + (v.note ? '<p>' + esc(v.note) + '</p>' : '');
+  }).join('');
+  document.getElementById('dbgDisc').textContent = DB.disclaimer;
+  draw();
+})();
+
+/* ---------- animated watermarks ---------- */
+(function(){
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var spots = [
+    ['.hero', [['-250px','120px','auto','auto',520,''], ['auto','auto','-260px','-160px',520,'rev']]],
+    ['#pillars', [['auto','10%','-220px','auto',460,'slow']]],
+    ['#sadhana', [['-240px','30%','auto','auto',500,'fast']]],
+    ['#panchanga', [['auto','auto','-230px','8%',480,'rev slow']]],
+    ['#dishabodh', [['-230px','6%','auto','auto',500,''], ['auto','auto','-240px','4%',460,'rev']]],
+    ['#hanumat', [['auto','20%','-220px','auto',470,'slow']]],
+    ['#vedavani', [['-250px','auto','auto','5%',500,'fast rev']]],
+    ['#authenticity', [['auto','auto','-120px','-140px',380,'']]]
+  ];
+  var layers = [];
+  spots.forEach(function(sp){
+    var host = document.querySelector(sp[0]);
+    if (!host) return;
+    sp[1].forEach(function(p){
+      var l = document.createElement('div');
+      l.className = 'wml ' + p[5];
+      l.setAttribute('aria-hidden', 'true');
+      l.style.left = p[0]; l.style.top = p[1]; l.style.right = p[2]; l.style.bottom = p[3];
+      l.style.width = p[4] + 'px'; l.style.height = p[4] + 'px';
+      l.innerHTML = '<span class="wmi"></span>';
+      host.insertBefore(l, host.firstChild);
+      layers.push(l);
+    });
+  });
+  // existing pseudo watermarks inside cards become animated layers too
+  document.querySelectorAll('.stage, .doha').forEach(function(host){
+    var l = document.createElement('div');
+    l.className = 'wml slow';
+    l.setAttribute('aria-hidden', 'true');
+    if (host.classList.contains('stage')) { l.style.inset = '6% 8%'; l.querySelector; }
+    else { l.style.inset = '15%'; }
+    l.innerHTML = '<span class="wmi"></span>';
+    host.insertBefore(l, host.firstChild);
+    layers.push(l);
+  });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ en.target.classList.toggle('paused', !en.isIntersecting); });
+    }, {rootMargin: '80px 0px'});
+    layers.forEach(function(l){ io.observe(l); });
+  }
+  if (reduce) return;
+  var ticking = false;
+  function parallax(){
+    ticking = false;
+    var vh = window.innerHeight;
+    layers.forEach(function(l){
+      var host = l.parentElement;
+      var r = host.getBoundingClientRect();
+      if (r.bottom < -100 || r.top > vh + 100) return;
+      var mid = r.top + r.height / 2 - vh / 2;
+      var y = Math.max(-40, Math.min(40, -mid * 0.06));
+      l.style.transform = 'translate3d(0,' + y.toFixed(1) + 'px,0)';
+    });
+  }
+  window.addEventListener('scroll', function(){ if (!ticking) { ticking = true; requestAnimationFrame(parallax); } }, {passive: true});
+  window.addEventListener('resize', parallax);
+  parallax();
+})();
+
+
+/* compact header menu */
+(function(){
+  var btn = document.getElementById('menuBtn'), panel = document.getElementById('menuPanel');
+  if (!btn || !panel) return;
+  function setOpen(open){
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    panel.hidden = !open;
+  }
+  btn.addEventListener('click', function(){ setOpen(panel.hidden); });
+  panel.addEventListener('click', function(e){ if (e.target.closest('a')) setOpen(false); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !panel.hidden) { setOpen(false); btn.focus(); } });
+  document.addEventListener('click', function(e){ if (!panel.hidden && !panel.contains(e.target) && !btn.contains(e.target)) setOpen(false); });
+  window.addEventListener('resize', function(){ if (window.innerWidth >= 1180 && !panel.hidden) setOpen(false); });
+})();
+</script>
+<style>
+.fold{margin:20px 0 0;min-width:0}
+.fold>summary{list-style:none;cursor:pointer;width:max-content;max-width:100%;margin:0 auto;padding:11px 22px;border-radius:999px;border:1px solid var(--line2);background:var(--surface);color:var(--gold);font-weight:600;font-size:14px;text-align:center}
+.fold>summary::-webkit-details-marker{display:none}
+.fold>summary::after{content:" +"}
+.fold[open]>summary::after{content:" −"}
+.fold[open]>summary{margin-bottom:20px}
+.f-copy .fold>summary{margin-left:0}
+</style>
+<script>
+(function(){
+  function fold(els,label){
+    els=[].slice.call(els).filter(Boolean); if(!els.length) return;
+    var d=document.createElement('details'),m=document.createElement('summary');
+    d.className='fold'; m.textContent=label; d.appendChild(m);
+    els[0].parentNode.insertBefore(d,els[0]);
+    els.forEach(function(e){d.appendChild(e)});
+  }
+  function q(x){return document.querySelector(x)}
+  document.querySelectorAll('.flist').forEach(function(list){
+    var rest=[].slice.call(list.children,3); if(rest.length<2) return;
+    var ul=document.createElement('ul'); ul.className='flist';
+    rest.forEach(function(li){ul.appendChild(li)});
+    list.parentNode.insertBefore(ul,list.nextSibling);
+    fold([ul],'More features');
+  });
+  fold([q('#reading-room .rr-journey'),q('#reading-room .rr-feats')],'See what’s planned');
+  fold([q('#panchanga .five'),q('#panchanga .naks')],'Five limbs and 27 Nakshatras');
+  fold([q('.db-chakras'),q('.db-directions'),q('#disha-compass'),q('#vastu-guide')],'Explore directions, compass and Vastu guide');
+  fold([q('#hanumat .feature')],'Preview the Chalisa reader');
+  fold([q('#technology .tech')],'How it works');
+  fold([q('#authenticity .auth')],'How our texts are checked');
+  function reveal(){
+    var t=location.hash.length>1&&document.getElementById(location.hash.slice(1)); if(!t) return;
+    for(var e=t;e;e=e.parentElement) if(e.tagName==='DETAILS') e.open=true;
+    t.scrollIntoView();
+  }
+  addEventListener('hashchange',reveal); reveal();
+})();
+</script>
+</body>
+</html>
