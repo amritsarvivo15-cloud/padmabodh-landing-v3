@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>27 Nakshatras — PadmaBodh</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <style>
+    :root {
+      --nk-bg: #0f0a06;
+      --nk-surface: rgba(255, 244, 224, 0.06);
+      --nk-border: rgba(255, 179, 102, 0.24);
+      --nk-gold: #f5b963;
+      --nk-saffron: #ff8c2e;
+      --nk-text: #fdf4e7;
+      --nk-muted: rgba(253, 244, 231, 0.72);
+    }
+    body.nk-page {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at 50% 0%, #2a180a 0%, #0f0a06 58%, #070402 100%);
+      color: var(--nk-text);
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    }
+    .nk-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 16px 24px;
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+    .nk-back {
+      color: var(--nk-gold);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .nk-back:hover { text-decoration: underline; }
+    .nk-hero {
+      text-align: center;
+      max-width: 820px;
+      margin: 8px auto 28px;
+      padding: 0 20px;
+    }
+    .nk-hero h1 {
+      font-size: clamp(28px, 5vw, 44px);
+      margin: 0 0 10px;
+      background: linear-gradient(90deg, #ffe0a3, #ff9933, #ffd28a);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .nk-hero p {
+      margin: 0;
+      color: var(--nk-muted);
+      font-size: 15px;
+      line-height: 1.6;
+    }
+    .nk-stage {
+      max-width: 1160px;
+      margin: 0 auto 48px;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: minmax(280px, 420px) 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+    @media (max-width: 860px) {
+      .nk-stage { grid-template-columns: 1fr; justify-items: center; }
+    }
+    /* Animated Celestial Wheel */
+    .nk-wheel-wrap {
+      position: relative;
+      width: min(88vw, 400px);
+      aspect-ratio: 1;
+      display: grid;
+      place-items: center;
+    }
+    .nk-ring-outer {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 1px dashed rgba(245, 185, 99, 0.38);
+      animation: nk-spin 90s linear infinite;
+    }
+    .nk-ring-inner {
+      position: absolute;
+      inset: 14%;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 140, 46, 0.25);
+      box-shadow: 0 0 60px rgba(255, 140, 46, 0.14) inset;
+    }
+    .nk-moon {
+      position: relative;
+      width: 34%;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 12px;
+      background: radial-gradient(circle at 35% 30%, #ffe8bf, #d9822b 65%, #5c2a08 100%);
+      color: #1b0d03;
+      box-shadow: 0 0 42px rgba(245, 185, 99, 0.35);
+      animation: nk-pulse 4.5s ease-in-out infinite;
+    }
+    .nk-moon strong { font-size: 16px; display: block; line-height: 1.15; }
+    .nk-moon span { font-size: 12px; opacity: 0.82; }
+    .nk-dot {
+      position: absolute;
+      top: 50%; left: 50%;
+      width: 12px; height: 12px;
+      margin: -6px 0 0 -6px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(255, 224, 163, 0.85);
+      background: #1b1008;
+      cursor: pointer;
+      padding: 0;
+      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+    .nk-dot:hover, .nk-dot.active {
+      background: var(--nk-saffron);
+      box-shadow: 0 0 14px rgba(255, 140, 46, 0.95);
+      transform: var(--pos) scale(1.65);
+    }
+    @keyframes nk-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes nk-pulse {
+      0%, 100% { box-shadow: 0 0 36px rgba(245, 185, 99, 0.28); }
+      50% { box-shadow: 0 0 58px rgba(255, 140, 46, 0.52); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .nk-ring-outer, .nk-moon { animation: none; }
+    }
+    /* Detail Card */
+    .nk-detail {
+      width: 100%;
+      background: var(--nk-surface);
+      border: 1px solid var(--nk-border);
+      border-radius: 22px;
+      padding: 26px 24px;
+      backdrop-filter: blur(8px);
+      transition: transform 0.25s ease, opacity 0.25s ease;
+    }
+    .nk-detail-badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--nk-gold);
+      background: rgba(245, 185, 99, 0.14);
+      border: 1px solid rgba(245, 185, 99, 0.3);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .nk-detail h2 { margin: 0 0 4px; font-size: clamp(24px, 3vw, 32px); }
+    .nk-detail .nk-hi-name { margin: 0 0 14px; font-size: 18px; color: var(--nk-gold); }
+    .nk-meta {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .nk-meta div {
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .nk-meta small { display: block; font-size: 12px; color: var(--nk-muted); }
+    .nk-meta strong { font-size: 14px; }
+    .nk-summary { font-size: 15px; line-height: 1.65; margin: 0 0 10px; }
+    .nk-summary.hi { color: #ffe4be; }
+    .nk-controls { display: flex; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
+    .nk-btn {
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--nk-border);
+      background: rgba(255, 140, 46, 0.16);
+      color: var(--nk-text);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .nk-btn:hover { background: rgba(255, 140, 46, 0.3); }
+    /* Grid of all 27 */
+    .nk-grid {
+      max-width: 1160px;
+      margin: 0 auto 64px;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 12px;
+    }
+    .nk-card {
+      text-align: left;
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: var(--nk-surface);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: var(--nk-text);
+      cursor: pointer;
+      transition: border-color 0.2s ease, transform 0.2s ease, background 0.2s ease;
+    }
+    .nk-card:hover, .nk-card.active {
+      border-color: var(--nk-saffron);
+      background: rgba(255, 140, 46, 0.14);
+      transform: translateY(-2px);
+    }
+    .nk-card .num { font-size: 12px; color: var(--nk-gold); font-weight: 700; }
+    .nk-card strong { display: block; font-size: 15px; margin: 2px 0; }
+    .nk-card span { display: block; font-size: 12px; color: var(--nk-muted); }
+  </style>
+</head>
+<body class="nk-page">
+  <header class="nk-topbar">
+    <a class="nk-back" href="index.html">← Back to PadmaBodh / मुख्य पृष्ठ</a>
+    <button id="nk-lang" class="lang-toggle" type="button">
+      <span class="lang-opt lang-en lang-active">EN</span>
+      <span class="lang-sep">/</span>
+      <span class="lang-opt lang-hi">हिन्दी</span>
+    </button>
+  </header>
+
+  <section class="nk-hero">
+    <h1 id="nk-title">The 27 Nakshatras</h1>
+    <p id="nk-subtitle">Tap any star on the animated lunar wheel or card below to explore its ruling planet, deity, symbol, and bilingual English / Hindi summary.</p>
+  </section>
+
+  <main class="nk-stage">
+    <div class="nk-wheel-wrap" aria-label="Animated 27 Nakshatra Wheel">
+      <div class="nk-ring-outer" id="nk-ring"></div>
+      <div class="nk-ring-inner"></div>
+      <div class="nk-moon">
+        <div>
+          <strong id="nk-moon-num">1 / 27</strong>
+          <span id="nk-moon-name">Ashwini</span>
+        </div>
+      </div>
+    </div>
+
+    <article class="nk-detail" id="nk-detail" aria-live="polite">
+      <span class="nk-detail-badge" id="d-num">Nakshatra 1 • 0°00' – 13°20' Aries</span>
+      <h2 id="d-en">Ashwini</h2>
+      <p class="nk-hi-name" id="d-hi">अश्विनी</p>
+      <div class="nk-meta">
+        <div><small id="lbl-ruler">Ruler / स्वामी</small><strong id="d-ruler">Ketu</strong></div>
+        <div><small id="lbl-deity">Deity / देवता</small><strong id="d-deity">Ashwini Kumaras</strong></div>
+        <div><small id="lbl-symbol">Symbol / प्रतीक</small><strong id="d-symbol">Horse's head</strong></div>
+      </div>
+      <p class="nk-summary" id="d-sum-en"></p>
+      <p class="nk-summary hi" id="d-sum-hi"></p>
+      <div class="nk-controls">
+        <button class="nk-btn" id="nk-prev" type="button">← Previous</button>
+        <button class="nk-btn" id="nk-next" type="button">Next →</button>
+        <button class="nk-btn" id="nk-pause" type="button">Pause Wheel</button>
+      </div>
+    </article>
+  </main>
+
+  <section class="nk-grid" id="nk-grid" aria-label="All 27 Nakshatras"></section>
+
+  <script>
+  const NAKSHATRAS = [
+    ["Ashwini", "अश्विनी", "Ketu", "Ashwini Kumaras", "Horse's head", "Swift energy, healing, and bold new beginnings.", "तीव्र ऊर्जा, आरोग्य और नई शुरुआत का नक्षत्र।"],
+    ["Bharani", "भरणी", "Venus", "Yama", "Yoni", "Discipline, transformation, and carrying responsibility.", "अनुशासन, परिवर्तन और दायित्व निभाने की शक्ति।"],
+    ["Krittika", "कृत्तिका", "Sun", "Agni", "Flame / Razor", "Sharp clarity, purification, and steady willpower.", "तेज बुद्धि, शुद्धि और दृढ़ इच्छाशक्ति का प्रतीक।"],
+    ["Rohini", "रोहिणी", "Moon", "Brahma", "Chariot", "Growth, creativity, beauty, and abundance.", "वृद्धि, रचनात्मकता, सौंदर्य और समृद्धि।"],
+    ["Mrigashira", "मृगशिरा", "Mars", "Soma", "Deer's head", "Curiosity, gentle searching, and restless learning.", "जिज्ञासा, कोमल खोज और निरंतर सीखने की प्रवृत्ति।"],
+    ["Ardra", "आर्द्रा", "Rahu", "Rudra", "Teardrop", "Storms that clear the air and renew insight.", "तूफ़ान के बाद स्पष्टता और गहरी अंतर्दृष्टि।"],
+    ["Punarvasu", "पुनर्वसु", "Jupiter", "Aditi", "Bow & Quiver", "Return of light, renewal, and warm optimism.", "प्रकाश की वापसी, नवजीवन और सकारात्मकता।"],
+    ["Pushya", "पुष्य", "Saturn", "Brihaspati", "Lotus / Udder", "Nourishment, patience, and spiritual grounding.", "पोषण, धैर्य और आध्यात्मिक स्थिरता।"],
+    ["Ashlesha", "आश्लेषा", "Mercury", "Nagas", "Coiled serpent", "Deep intuition, sharp perception, and focus.", "गहरी अंतर्दृष्टि, तीव्र बोध और एकाग्रता।"],
+    ["Magha", "मघा", "Ketu", "Pitris", "Royal throne", "Ancestral strength, dignity, and leadership.", "पूर्वजों का आशीर्वाद, गरिमा और नेतृत्व।"],
+    ["Purva Phalguni", "पूर्वा फाल्गुनी", "Venus", "Bhaga", "Hammock", "Joy, rest, affection, and artistic expression.", "आनंद, विश्राम, स्नेह और कलात्मक अभिव्यक्ति।"],
+    ["Uttara Phalguni", "उत्तरा फाल्गुनी", "Sun", "Aryaman", "Bed legs", "Partnership, reliability, and lasting kindness.", "साझेदारी, विश्वसनीयता और स्थायी करुणा।"],
+    ["Hasta", "हस्त", "Moon", "Savitar", "Open hand", "Craft, precision, resourcefulness, and humor.", "कौशल, सटीकता, चतुराई और हास्यबोध।"],
+    ["Chitra", "चित्रा", "Mars", "Vishwakarma", "Bright jewel", "Design, brilliance, and shaping beauty with purpose.", "रचना, चमक और उद्देश्यपूर्ण सौंदर्य निर्माण।"],
+    ["Swati", "स्वाती", "Rahu", "Vayu", "Young shoot", "Independence, adaptability, and graceful movement.", "स्वतंत्रता, अनुकूलनशीलता और सहज गति।"],
+    ["Vishakha", "विशाखा", "Jupiter", "Indra-Agni", "Triumphal arch", "Focused ambition, determination, and growth.", "लक्ष्य के प्रति निष्ठा, दृढ़ता और उन्नति।"],
+    ["Anuradha", "अनुराधा", "Saturn", "Mitra", "Lotus", "Devotion, friendship, and calm perseverance.", "भक्ति, मित्रता और शांत दृढ़ता।"],
+    ["Jyeshtha", "ज्येष्ठा", "Mercury", "Indra", "Amulet / Umbrella", "Protection, seniority, and courageous poise.", "संरक्षण, वरिष्ठता और साहसिक संतुलन।"],
+    ["Mula", "मूल", "Ketu", "Nirriti", "Tied roots", "Getting to the root truth and shedding the old.", "मूल सत्य की खोज और पुराने का त्याग।"],
+    ["Purva Ashadha", "पूर्वाषाढ़ा", "Venus", "Apas", "Fan / Tusk", "Confidence, momentum, and cleansing enthusiasm.", "आत्मविश्वास, गति और निर्मल उत्साह।"],
+    ["Uttara Ashadha", "उत्तराषाढ़ा", "Sun", "Vishvedevas", "Elephant tusk", "Enduring victory built on integrity and truth.", "सत्य और निष्ठा पर टिकी स्थायी विजय।"],
+    ["Shravana", "श्रवण", "Moon", "Vishnu", "Ear / Three steps", "Deep listening, learning, and quiet wisdom.", "गहरा श्रवण, ज्ञानार्जन और शांत विवेक।"],
+    ["Dhanishta", "धनिष्ठा", "Mars", "Vasus", "Drum", "Rhythm, harmony, generosity, and shared success.", "लय, समरसता, उदारता और साझा सफलता।"],
+    ["Shatabhisha", "शतभिषा", "Rahu", "Varuna", "Empty circle", "Healing solitude, inquiry, and cosmic perspective.", "आरोग्यपूर्ण एकांत, खोज और व्यापक दृष्टि।"],
+    ["Purva Bhadrapada", "पूर्वा भाद्रपद", "Jupiter", "Aja Ekapada", "Sword", "Intensity, idealism, and inner awakening.", "तीव्रता, आदर्शवाद और आंतरिक जागरण।"],
+    ["Uttara Bhadrapada", "उत्तरा भाद्रपद", "Saturn", "Ahir Budhnya", "Twin legs", "Depth, stillness, compassion, and steady wisdom.", "गहराई, स्थिरता, करुणा और अडिग विवेक।"],
+    ["Revati", "रेवती", "Mercury", "Pushan", "Fish / Drum", "Safe journeys, gentle care, and graceful completion.", "सुरक्षित यात्रा, स्नेहपूर्ण देखभाल और सौम्य पूर्णता।"]
+  ];
+
+  const ring = document.getElementById('nk-ring');
+  const grid = document.getElementById('nk-grid');
+  let active = 0;
+  let paused = false;
+  let lang = 'en';
+
+  const radius = 48.5;
+  NAKSHATRAS.forEach((n, i) => {
+    const angle = (i / 27) * 360 - 90;
+    const rad = angle * Math.PI / 180;
+    const x = Math.cos(rad) * radius;
+    const y = Math.sin(rad) * radius;
+    const dot = document.createElement('button');
+    dot.className = 'nk-dot';
+    dot.type = 'button';
+    dot.title = `${i+1}. ${n[0]} (${n[1]})`;
+    dot.setAttribute('aria-label', `${n[0]} Nakshatra`);
+    const pos = `translate(${x.toFixed(2)}%, ${y.toFixed(2)}%)`;
+    dot.style.setProperty('--pos', `translate(${(x * 3.8).toFixed(1)}px, ${(y * 3.8).toFixed(1)}px)`);
+    dot.style.transform = `translate(${(x * 3.8).toFixed(1)}px, ${(y * 3.8).toFixed(1)}px)`;
+    dot.style.left = '50%';
+    dot.style.top = '50%';
+    dot.addEventListener('click', () => select(i));
+    ring.appendChild(dot);
+
+    const card = document.createElement('button');
+    card.className = 'nk-card';
+    card.type = 'button';
+    card.innerHTML = `<span class="num">#${i+1} • ${n[2]}</span><strong>${n[0]}</strong><span>${n[1]} — ${n[3]}</span>`;
+    card.addEventListener('click', () => select(i));
+    grid.appendChild(card);
+  });
+
+  function select(i) {
+    active = (i + 27) % 27;
+    const n = NAKSHATRAS[active];
+    document.getElementById('nk-moon-num').textContent = `${active + 1} / 27`;
+    document.getElementById('nk-moon-name').textContent = lang === 'hi' ? n[1] : n[0];
+    document.getElementById('d-num').textContent = lang === 'hi' ? `नक्षत्र ${active + 1} / 27` : `Nakshatra ${active + 1} / 27`;
+    document.getElementById('d-en').textContent = n[0];
+    document.getElementById('d-hi').textContent = n[1];
+    document.getElementById('d-ruler').textContent = n[2];
+    document.getElementById('d-deity').textContent = n[3];
+    document.getElementById('d-symbol').textContent = n[4];
+    document.getElementById('d-sum-en').textContent = n[5];
+    document.getElementById('d-sum-hi').textContent = n[6];
+    ring.querySelectorAll('.nk-dot').forEach((el, idx) => el.classList.toggle('active', idx === active));
+    grid.querySelectorAll('.nk-card').forEach((el, idx) => el.classList.toggle('active', idx === active));
+  }
+
+  document.getElementById('nk-prev').addEventListener('click', () => select(active - 1));
+  document.getElementById('nk-next').addEventListener('click', () => select(active + 1));
+  document.getElementById('nk-pause').addEventListener('click', (e) => {
+    paused = !paused;
+    ring.style.animationPlayState = paused ? 'paused' : 'running';
+    e.target.textContent = paused ? (lang === 'hi' ? 'चक्र चलाएँ' : 'Resume Wheel') : (lang === 'hi' ? 'चक्र रोकें' : 'Pause Wheel');
+  });
+
+  document.getElementById('nk-lang').addEventListener('click', () => {
+    lang = lang === 'en' ? 'hi' : 'en';
+    const isHi = lang === 'hi';
+    document.querySelector('.lang-en').classList.toggle('lang-active', !isHi);
+    document.querySelector('.lang-hi').classList.toggle('lang-active', isHi);
+    document.getElementById('nk-title').textContent = isHi ? '27 नक्षत्र — चंद्र चक्र' : 'The 27 Nakshatras';
+    document.getElementById('nk-subtitle').textContent = isHi
+      ? 'किसी भी नक्षत्र पर टैप करें और उसके स्वामी ग्रह, देवता, प्रतीक तथा हिंदी व अंग्रेज़ी सारांश को जानें।'
+      : 'Tap any star on the animated lunar wheel or card below to explore its ruling planet, deity, symbol, and bilingual English / Hindi summary.';
+    document.getElementById('nk-prev').textContent = isHi ? '← पिछला' : '← Previous';
+    document.getElementById('nk-next').textContent = isHi ? 'अगला →' : 'Next →';
+    select(active);
+  });
+
+  select(0);
+  </script>
+</body>
+</html>

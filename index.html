@@ -733,7 +733,12 @@ footer a{display:inline-block;padding:11px 4px}
     </div>
     <div class="v3-roadmap-item">
       <strong data-i18n="rm3t">Dedicated Deep-Dive Guides</strong>
-      <span data-i18n="rm3d">Separate pages for Vastu, 27 Nakshatras, and Hanumat studies.</span>
+      <span data-i18n="rm3d">Explore separate interactive pages:</span>
+      <div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:6px;">
+        <a href="nakshatras.html" style="font-size:12px;font-weight:600;color:#c45100;text-decoration:underline;">27 Nakshatras</a>
+        <a href="vastu.html" style="font-size:12px;font-weight:600;color:#c45100;text-decoration:underline;">Vastu Guide</a>
+        <a href="hanumat.html" style="font-size:12px;font-weight:600;color:#c45100;text-decoration:underline;">Hanumat</a>
+      </div>
     </div>
     <div class="v3-roadmap-item">
       <strong data-i18n="rm4t">HTTPS Sensor Calibration</strong>
@@ -1351,6 +1356,24 @@ footer a{display:inline-block;padding:11px 4px}
     i18nEls.forEach(el => {
       const key = el.dataset.i18n;
       el.textContent = isHi && dict.hi[key] ? dict.hi[key] : el.dataset.en;
+    });
+    const headingMap = {
+      'Ancient Wisdom. Intelligent Guidance.': 'प्राचीन ज्ञान। बुद्धिमान मार्गदर्शन।',
+      'Four Pillars': 'चार प्रमुख स्तंभ',
+      'Daily Sadhana': 'दैनिक साधना',
+      'Panchanga': 'पंचांग',
+      'DishaBodh': 'दिशाबोध',
+      'Hanumat': 'हनुमत',
+      'VedaVani': 'वेदवाणी',
+      'Technology': 'तकनीक',
+      'Authenticity': 'प्रामाणिकता'
+    };
+    document.querySelectorAll('h1, h2').forEach(h => {
+      if (!h.dataset.en && !h.dataset.i18n) h.dataset.en = h.textContent.trim();
+      const orig = h.dataset.en;
+      if (orig && headingMap[orig]) {
+        h.textContent = isHi ? headingMap[orig] : orig;
+      }
     });
     try { localStorage.setItem('padmabodh_lang', lang); } catch(e) {}
   }
