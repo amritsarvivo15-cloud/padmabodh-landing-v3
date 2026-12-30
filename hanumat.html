@@ -28,14 +28,53 @@
     .sub-card strong { display: block; font-size: 17px; color: #ffad5c; margin-bottom: 8px; }
     .sub-card p { margin: 0 0 6px; font-size: 15px; line-height: 1.65; }
     .sub-card .hi { color: #ffe4be; }
+  
+    .pb-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: #fdf4e7;
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: 0.02em;
+    }
+    .pb-brand img {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1.5px solid rgba(245, 185, 99, 0.55);
+      box-shadow: 0 0 12px rgba(255, 140, 46, 0.25);
+    }
+    .pb-subnav {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .pb-subnav a {
+      color: rgba(253, 244, 231, 0.82);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pb-subnav a:hover, .pb-subnav a.active {
+      color: #f5b963;
+    }
   </style>
+  <link rel="icon" href="assets/images/padmabodh-logo.webp">
+  <link rel="apple-touch-icon" href="assets/images/padmabodh-logo.webp">
 </head>
 <body class="sub-page">
   <div class="sub-wrap">
-    <div class="sub-top">
-      <a class="sub-back" href="index.html">← Back to PadmaBodh / मुख्य पृष्ठ</a>
-      <a class="sub-back" href="nakshatras.html">27 Nakshatras →</a>
-    </div>
+    <div class="sub-top"><a class="pb-brand" href="index.html"><img src="assets/images/padmabodh-logo.webp" alt="PadmaBodh logo"><span>PadmaBodh</span></a>
+    <nav class="pb-subnav" aria-label="Guides">
+      <a href="index.html">Home</a>
+      <a href="nakshatras.html">27 Nakshatras</a>
+      <a href="vastu.html">Vastu</a>
+      <a href="hanumat.html" class="active">Hanumat</a>
+    </nav></div>
     <header class="sub-hero">
       <h1>Hanumat — Devotion, Strength & Clarity</h1>
       <p>A dedicated space for Hanuman Chalisa reflections, daily practice tips, and concise English / Hindi summaries. / हनुमान चालीसा चिंतन, दैनिक साधना और सरल हिंदी-अंग्रेज़ी सारांश के लिए समर्पित पृष्ठ।</p>

@@ -210,11 +210,53 @@
     .nk-card .num { font-size: 12px; color: var(--nk-gold); font-weight: 700; }
     .nk-card strong { display: block; font-size: 15px; margin: 2px 0; }
     .nk-card span { display: block; font-size: 12px; color: var(--nk-muted); }
+  
+    .pb-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: #fdf4e7;
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: 0.02em;
+    }
+    .pb-brand img {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1.5px solid rgba(245, 185, 99, 0.55);
+      box-shadow: 0 0 12px rgba(255, 140, 46, 0.25);
+    }
+    .pb-subnav {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .pb-subnav a {
+      color: rgba(253, 244, 231, 0.82);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pb-subnav a:hover, .pb-subnav a.active {
+      color: #f5b963;
+    }
   </style>
+  <link rel="icon" href="assets/images/padmabodh-logo.webp">
+  <link rel="apple-touch-icon" href="assets/images/padmabodh-logo.webp">
 </head>
 <body class="nk-page">
   <header class="nk-topbar">
-    <a class="nk-back" href="index.html">← Back to PadmaBodh / मुख्य पृष्ठ</a>
+    <a class="pb-brand" href="index.html"><img src="assets/images/padmabodh-logo.webp" alt="PadmaBodh logo"><span>PadmaBodh</span></a>
+    <nav class="pb-subnav" aria-label="Guides">
+      <a href="index.html">Home</a>
+      <a href="nakshatras.html" class="active">27 Nakshatras</a>
+      <a href="vastu.html">Vastu</a>
+      <a href="hanumat.html">Hanumat</a>
+    </nav>
     <button id="nk-lang" class="lang-toggle" type="button">
       <span class="lang-opt lang-en lang-active">EN</span>
       <span class="lang-sep">/</span>
