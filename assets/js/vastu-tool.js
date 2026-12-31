@@ -165,13 +165,35 @@
     renderDirCard(show);
   }
 
+  function evLabel(code){
+    return code === 'C' ? t('classical') : code === 'D' ? t('disputed') : t('modern');
+  }
+  function evBadge(code){
+    var k = code === 'C' || code === 'D' ? code : 'M';
+    return '<span class="vt-src vt-src-' + k + '">' + evLabel(k) + '</span>';
+  }
+  function sourceBlock(item){
+    if (!item) return '';
+    var bits = [];
+    if (item.sources && item.sources.length) bits.push(item.sources.join(' · '));
+    if (item.remedySources && item.remedySources.length) bits.push(item.remedySources.join(' · '));
+    if (item.deitySource) bits.push(L(item.deitySource));
+    if (item.classicalUses) bits.push(L(item.classicalUses));
+    var html = '';
+    if (item.dispute) html += '<p class="vt-dispute"><b>' + t('dispute') + '.</b> ' + L(item.dispute) + '</p>';
+    if (bits.length) html += '<details class="vt-source"><summary>' + t('source') + '</summary><p>' + bits.join('<br>') + '</p></details>';
+    return html;
+  }
+
   function renderDirCard(d){
     var html = '<h3>' + (d.code === 'C' ? '◎' : d.code) + ' · ' + L(d.name) + ' <span class="sk" lang="hi">' + d.name.hi + '</span></h3>';
     html += '<p>' + L(d.essence) + '</p><div class="vt-meta">';
-    html += '<div><span>' + t('deity') + '</span><span>' + L(d.deity) + '</span></div>';
-    html += '<div><span>' + t('graha') + '</span><span>' + L(d.graha) + '</span></div>';
-    html += '<div><span>' + t('element') + '</span><span>' + L(d.element) + '</span></div>';
-    html += '<div><span>' + t('colours') + '</span><span>' + L(d.colours) + '</span></div></div>';
+    html += '<div><span>' + t('deity') + ' ' + evBadge(d.deityEvidence || 'C') + '</span><span>' + L(d.deity) + '</span></div>';
+    html += '<div><span>' + t('graha') + ' ' + evBadge('M') + '</span><span>' + L(d.graha) + '</span></div>';
+    html += '<div><span>' + t('element') + ' ' + evBadge('M') + '</span><span>' + L(d.element) + '</span></div>';
+    html += '<div><span>' + t('colours') + ' ' + evBadge('M') + '</span><span>' + L(d.colours) + '</span></div></div>';
+    html += '<p class="vt-note">' + t('modernChart') + '</p>';
+    html += sourceBlock(d);
     $('vtDirCard').innerHTML = html;
   }
 
@@ -180,7 +202,10 @@
     var info = VS.door[code];
     if (!info) { $('vtDoor').innerHTML = ''; return; }
     var toneKey = info.tone === 'favourable' ? 'favourable' : info.tone === 'acceptable' ? 'acceptable' : info.tone === 'mixed' ? 'mixed' : 'care';
-    $('vtDoor').innerHTML = '<div class="vt-card vt-door"><span class="vt-tone ' + info.tone + '">' + t(toneKey) + '</span><h3>' + L(info.title) + '</h3><p>' + L(info.reading) + '</p></div>';
+    var note = VS.door.note;
+    $('vtDoor').innerHTML = '<div class="vt-card vt-door"><span class="vt-tone ' + info.tone + '">' + t(toneKey) + '</span> ' + evBadge(info.evidence) +
+      '<h3>' + L(info.title) + '</h3><p>' + L(info.reading) + '</p>' +
+      (note ? '<p>' + L(note.text) + '</p>' + sourceBlock(note) : '') + '</div>';
   }
 
   function renderScore(){
@@ -206,12 +231,13 @@
       var look = assigned || facing;
       var g = assigned ? grade(it, assigned) : grade(it, facing);
       var badge = assigned ? g : 'unknown';
-      return '<article class="vt-item"><header><h3>' + L(it.name) + '</h3><span class="vt-badge ' + badge + '">' + t(badge) + '</span></header>' +
+      return '<article class="vt-item"><header><h3>' + L(it.name) + '</h3><span class="vt-item-tags">' + evBadge(it.evidence) + '<span class="vt-badge ' + badge + '">' + t(badge) + '</span></span></header>' +
         '<p class="dirs">' + t('ideal') + ': ' + it.ideal.join(', ') +
         (it.acceptable.length ? ' · ' + t('acceptable') + ': ' + it.acceptable.join(', ') : '') +
         (it.avoid.length ? ' · ' + t('avoid') + ': ' + it.avoid.join(', ') : '') + '</p>' +
         '<p><b>' + t('why') + '.</b> ' + L(it.why) + '</p>' +
-        '<p><b>' + t('remedy') + '.</b> ' + L(it.remedies) + '</p>' +
+        sourceBlock(it) +
+        '<p><b>' + t('remedy') + '.</b> ' + L(it.remedies) + ' ' + evBadge(it.remedyEvidence || 'M') + '</p>' +
         '<label>' + t('assign') + '<select class="vt-assign" data-item="' + it.id + '">' + dirOptions(assigned) + '</select></label></article>';
     }).join('');
     $('vtCheck').querySelectorAll('select').forEach(function(sel){
@@ -277,6 +303,22 @@
     renderChecklist();
     renderPlanner();
     $('vtModeNow').textContent = L(mode().name);
+    var adapt = $('vtAdapt');
+    if (adapt) {
+      if (mode().adapted) { adapt.hidden = false; adapt.textContent = L(mode().adaptNote); }
+      else { adapt.hidden = true; adapt.textContent = ''; }
+    }
+    renderAbout();
+  }
+
+  function renderAbout(){
+    var box = $('vtAbout');
+    if (!box || !VS.sourcesAbout) return;
+    var A = VS.sourcesAbout;
+    box.innerHTML = '<details class="vt-about" id="vtAboutPanel"><summary>' + L(A.title) + '</summary><p>' + L(A.lead) + '</p><ul>' +
+      A.texts.map(function(x){ return '<li><b>' + L(x.name) + '.</b> ' + L(x.note) + '</li>'; }).join('') +
+      '</ul>' + A.caveats.map(function(c){ return '<p>' + L(c) + '</p>'; }).join('') +
+      '<p>' + L(VS.meta.scholarNote) + '</p></details>';
   }
 
   /* motion */

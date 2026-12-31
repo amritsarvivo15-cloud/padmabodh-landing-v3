@@ -29,7 +29,8 @@
     <div class="vt-hero">
       <p class="eyebrow">DishaBodh · दिशाबोध</p>
       <h1>Vastu tool <span class="hi" lang="hi">वास्तु साधन</span></h1>
-      <p data-ui="guideLead">Pick a mode, set the direction, then read what each side of the plan asks for. No demolition — only placement, light and care.</p>
+      <p data-ui="guideLead">Pick a mode, set the direction, then read tagged guidance. Start with light, ventilation, cleanliness and an open centre.</p>
+      <p class="vt-practical" data-ui="practical">Practical first: light, ventilation, cleanliness, and an open Brahmasthan.</p>
     </div>
 
     <div class="vt-steps" role="tablist" aria-label="Guide steps">
@@ -100,6 +101,7 @@
       <h2 data-ui="step3Title">Your reading</h2>
       <p class="lead"><span data-ui="readingFor">Reading for</span> <b id="vtModeNow">Home</b>. <span data-ui="step3Lead">See the facing, the score, and a direction-by-direction guide for this mode.</span></p>
       <div class="vt-chips" id="vtModeChips" role="group" aria-label="Modes"></div>
+      <p class="vt-adapt" id="vtAdapt" hidden></p>
       <div id="vtDoor"></div>
       <div class="vt-score" id="vtScore"></div>
       <div id="vtPlanner" class="vt-hidden"></div>
@@ -112,7 +114,7 @@
     </section>
 
     <p class="vt-foot" id="vtGuideBar"><button type="button" class="vt-btn vt-btn-line" id="vtStart" data-ui="startGuide">Start the guide</button></p>
-    <p class="vt-foot" data-ui="provisional">Guidance is structured so it can be refined against classical sources. Schools differ on some elements and rooms.</p>
+    <div id="vtAbout"></div>
     <p class="vt-foot" id="vtDisc"></p>
   </main>
 
