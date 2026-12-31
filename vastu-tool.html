@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>DishaBodh Vastu Tool — PadmaBodh</title>
+  <meta name="description" content="A beginner-friendly Vastu tool with a working compass, home, work, shop, plot and room modes.">
+  <meta name="theme-color" content="#FAF5E8">
+  <link rel="icon" href="assets/images/padmabodh-logo.webp">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/vastu-tool.css">
+</head>
+<body class="vt-page">
+  <a class="vt-skip" href="#vtMain" data-ui="skip">Skip to the tool</a>
+  <header class="vt-top">
+    <a class="vt-brand" href="index.html#disha-compass">
+      <img src="assets/images/padmabodh-logo.webp" alt="">
+      <span><b data-ui="toolName">DishaBodh</b><small data-ui="toolSub">Vastu tool</small></span>
+    </a>
+    <div class="vt-top-actions">
+      <button type="button" class="vt-lang" id="vtLang" data-ui-aria="langAria" aria-label="Toggle language between English and Hindi">
+        <span id="vtLangEn" class="on">EN</span><span>/</span><span id="vtLangHi">हिन्दी</span>
+      </button>
+      <a class="vt-btn vt-btn-line" href="index.html" data-ui="back">PadmaBodh</a>
+    </div>
+  </header>
+
+  <main class="vt-wrap" id="vtMain">
+    <div class="vt-hero">
+      <p class="eyebrow">DishaBodh · दिशाबोध</p>
+      <h1>Vastu tool <span class="hi" lang="hi">वास्तु साधन</span></h1>
+      <p data-ui="guideLead">Pick a mode, set the direction, then read what each side of the plan asks for. No demolition — only placement, light and care.</p>
+    </div>
+
+    <div class="vt-steps" role="tablist" aria-label="Guide steps">
+      <button type="button" data-step="1" aria-current="step"><span data-ui="step1">Mode</span></button>
+      <button type="button" data-step="2"><span data-ui="step2">Direction</span></button>
+      <button type="button" data-step="3"><span data-ui="step3">Reading</span></button>
+    </div>
+
+    <section class="vt-panel vt-fade" id="vtStep1" tabindex="-1">
+      <h2 data-ui="step1Title">What are you arranging?</h2>
+      <p class="lead" data-ui="step1Lead">Choose the kind of place. You can change this later.</p>
+      <div class="vt-modes" id="vtModes"></div>
+      <div class="vt-nav">
+        <button type="button" class="vt-btn vt-btn-line" id="vtSkip" data-ui="skipGuide">Skip the guide</button>
+        <button type="button" class="vt-btn vt-btn-gold" id="vtNext1" data-ui="next">Continue</button>
+      </div>
+    </section>
+
+    <section class="vt-panel vt-fade vt-hidden" id="vtStep2" tabindex="-1">
+      <h2 data-ui="step2Title">Find the direction</h2>
+      <p class="lead" data-ui="step2Lead">Turn with the phone, drag the dial, or tap a direction. Lock the main door when it faces the pointer.</p>
+      <div class="vt-layout">
+        <div>
+          <div class="vt-stage">
+            <div class="vt-pointer" aria-hidden="true"><span data-ui="facing">Facing</span></div>
+            <div class="vt-dial" id="vtDial" role="slider" tabindex="0" aria-label="Vastu compass dial" aria-valuemin="0" aria-valuemax="359" aria-valuenow="45">
+              <div class="vt-rotor" id="vtRotor">
+                <img class="vt-disc" src="assets/images/img-36-201c60bd5e.webp" alt="" width="960" height="960" draggable="false">
+                <svg class="vt-ring" id="vtRing" viewBox="0 0 400 400" aria-hidden="true"></svg>
+              </div>
+              <img class="vt-center" src="assets/images/img-37-5f54d84bb2.webp" alt="" width="320" height="320" draggable="false">
+            </div>
+          </div>
+          <p class="vt-hint" data-ui="dragHint">Drag the dial, or use the arrows</p>
+          <div class="vt-rotate">
+            <button type="button" class="vt-btn vt-btn-line" id="vtLeft" data-ui="rotateLeft">Turn left</button>
+            <button type="button" class="vt-btn vt-btn-line" id="vtRight" data-ui="rotateRight">Turn right</button>
+          </div>
+        </div>
+        <div>
+          <div class="vt-read" aria-live="polite">
+            <div class="vt-deg" id="vtDeg">45°</div>
+            <div class="vt-face"><b id="vtCode">NE</b><span class="sk" lang="hi" id="vtDeva">ईशान</span><span id="vtName">Northeast</span></div>
+            <div class="vt-modepill" id="vtModePill">Manual</div>
+          </div>
+          <div class="vt-actions">
+            <button type="button" class="vt-btn vt-btn-gold" id="vtEnable" data-ui="enableCompass">Enable compass</button>
+            <button type="button" class="vt-btn vt-btn-line" id="vtManual" hidden data-ui="manualMode">Use manual mode</button>
+            <button type="button" class="vt-btn vt-btn-line" id="vtLock" data-ui="lockDoor">Lock my main door</button>
+          </div>
+          <p class="vt-status" id="vtStatus" data-ui="dragHint">Drag the dial, or use the arrows</p>
+          <label class="vt-slider"><span><span data-ui="slider">Manual direction</span> <output id="vtSliderOut">45°</output></span>
+            <input type="range" id="vtSlider" min="0" max="359" step="1" value="45" aria-label="Manual compass heading in degrees">
+          </label>
+          <div class="vt-chips" id="vtChips" role="group" aria-label="Choose a direction"></div>
+          <article class="vt-card" id="vtDirCard"></article>
+          <p class="vt-note" data-ui="calibrate">Calibrate by moving the phone in a figure-8, away from metal and magnets.</p>
+          <p class="vt-note" id="vtSecure" data-ui="secure">Live compass needs a secure page (HTTPS) and, on iPhone, a permission tap. Manual mode always works.</p>
+        </div>
+      </div>
+      <div class="vt-nav">
+        <button type="button" class="vt-btn vt-btn-line" id="vtBack2" data-ui="backStep">Back</button>
+        <button type="button" class="vt-btn vt-btn-gold" id="vtNext2" data-ui="next">Continue</button>
+      </div>
+    </section>
+
+    <section class="vt-panel vt-fade vt-hidden" id="vtStep3" tabindex="-1">
+      <h2 data-ui="step3Title">Your reading</h2>
+      <p class="lead"><span data-ui="readingFor">Reading for</span> <b id="vtModeNow">Home</b>. <span data-ui="step3Lead">See the facing, the score, and a direction-by-direction guide for this mode.</span></p>
+      <div class="vt-chips" id="vtModeChips" role="group" aria-label="Modes"></div>
+      <div id="vtDoor"></div>
+      <div class="vt-score" id="vtScore"></div>
+      <div id="vtPlanner" class="vt-hidden"></div>
+      <h3 style="font-family:var(--display);margin:18px 0 0" data-ui="checklist">Placement checklist</h3>
+      <div class="vt-list" id="vtCheck"></div>
+      <div class="vt-nav">
+        <button type="button" class="vt-btn vt-btn-line" id="vtBack3" data-ui="backStep">Back</button>
+        <a class="vt-btn vt-btn-line" href="vastu.html" data-ui="openGuide">Open the Vastu guide</a>
+      </div>
+    </section>
+
+    <p class="vt-foot" id="vtGuideBar"><button type="button" class="vt-btn vt-btn-line" id="vtStart" data-ui="startGuide">Start the guide</button></p>
+    <p class="vt-foot" data-ui="provisional">Guidance is structured so it can be refined against classical sources. Schools differ on some elements and rooms.</p>
+    <p class="vt-foot" id="vtDisc"></p>
+  </main>
+
+  <script src="assets/data/vastu-shastra.js"></script>
+  <script src="assets/js/vastu-tool.js"></script>
+  <script>
+    (function(){
+      var d = document.getElementById('vtDisc');
+      if (d && window.VASTU_SHASTRA) {
+        var lang = 'en';
+        try { lang = localStorage.getItem('padmabodh_lang') || 'en'; } catch(e) {}
+        d.textContent = window.VASTU_SHASTRA.meta.disclaimer[lang] || window.VASTU_SHASTRA.meta.disclaimer.en;
+        document.getElementById('vtLang').addEventListener('click', function(){
+          setTimeout(function(){
+            var l = document.documentElement.lang === 'hi' ? 'hi' : 'en';
+            d.textContent = window.VASTU_SHASTRA.meta.disclaimer[l];
+          }, 0);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

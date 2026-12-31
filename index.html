@@ -491,43 +491,29 @@ footer a{display:inline-block;padding:11px 4px}
 
     <div class="dbc rv" id="disha-compass">
       <div class="sec-head">
-        <p class="eyebrow"><span class="eb-en">Compass demo</span> <span class="eb-hi"><span class="eb-dot" aria-hidden="true">·</span> <span class="hi" lang="hi">दिशा सूचक</span></span></p>
-        <h3 class="db-dirtitle">Working Vastu compass<span class="hi" lang="hi">कार्यशील वास्तु कम्पास</span></h3>
-        <p class="soon-line"><span class="soon">DishaBodh app · Coming soon</span></p>
-        <p>Turn with your phone, or use the slider and direction buttons. The guidance card follows the direction you face.<span class="hi" lang="hi"> फ़ोन घुमाइए या स्लाइडर और दिशा बटन का उपयोग कीजिए।</span></p>
+        <p class="eyebrow"><span class="eb-en">Vastu tool</span> <span class="eb-hi"><span class="eb-dot" aria-hidden="true">·</span> <span class="hi" lang="hi">वास्तु साधन</span></span></p>
+        <h3 class="db-dirtitle">DishaBodh Vastu tool<span class="hi" lang="hi">दिशाबोध वास्तु साधन</span></h3>
+        <p>A working compass with Home, Work, Shop, Plot and Room modes. Find the direction, lock the main door, and read simple placement guidance.<span class="hi" lang="hi"> कार्यशील कम्पास, घर-कार्य-दुकान-भूमि मोड, मुख्य द्वार स्थिर करना, और सरल स्थान मार्गदर्शन।</span></p>
       </div>
-      <div class="dbc-layout">
-        <div class="dbc-stage">
-          <div class="dbc-pointer" aria-hidden="true"><span>Facing</span></div>
-          <div class="dbc-dialbox" id="dbcDialbox" role="img" aria-label="Vastu compass dial">
-            <div class="dbc-rotor" id="dbcRotor">
-              <img class="dbc-disc" src="assets/images/img-36-201c60bd5e.webp" alt="" width="960" height="960" draggable="false">
-              <svg class="dbc-ticks" viewBox="0 0 400 400" aria-hidden="true">
-                <g id="dbcTickG"></g>
-              </svg>
-            </div>
-            <img class="dbc-center" src="assets/images/img-37-5f54d84bb2.webp" alt="" width="320" height="320" draggable="false">
-          </div>
-          <p class="dbc-draghint">Drag the dial to turn it</p>
+      <div class="dbc-teaser">
+        <div class="dbc-teaser-dial" aria-hidden="true">
+          <img src="assets/images/img-36-201c60bd5e.webp" alt="" width="960" height="960">
+          <img class="dbc-teaser-center" src="assets/images/img-37-5f54d84bb2.webp" alt="" width="320" height="320">
         </div>
-        <div class="dbc-panel">
-          <div class="dbc-read" aria-live="polite">
-            <div class="dbc-deg" id="dbcDeg"><span class="roll" data-roll="45" aria-hidden="true"></span><span class="roll-sfx" aria-hidden="true">°</span><span class="sr" id="dbcDegTxt">45°</span></div>
-            <div class="dbc-face"><b id="dbcCode">NE</b><span class="sk" lang="hi" id="dbcDeva">ईशान</span><span id="dbcName">Northeast</span></div>
-            <div class="dbc-mode" id="dbcMode">Manual mode</div>
+        <div class="dbc-teaser-copy">
+          <ol class="dbc-teaser-steps">
+            <li><b>1 · Mode</b> Home, office, shop, plot or a single room.<span class="hi" lang="hi"> घर, कार्यालय, दुकान, भूमि या एक कक्ष।</span></li>
+            <li><b>2 · Direction</b> Live phone compass, or drag the dial on a computer.<span class="hi" lang="hi"> फ़ोन कम्पास, या कंप्यूटर पर चक्र घुमाएँ।</span></li>
+            <li><b>3 · Reading</b> Ideal, acceptable or avoid — with a simple remedy and a Vastu score.<span class="hi" lang="hi"> आदर्श, स्वीकार्य या वर्जित — सरल उपाय और वास्तु अंक।</span></li>
+          </ol>
+          <div class="dbc-teaser-modes" aria-label="Vastu tool modes">
+            <a href="vastu-tool.html?mode=home">Home</a>
+            <a href="vastu-tool.html?mode=work">Work</a>
+            <a href="vastu-tool.html?mode=shop">Shop</a>
+            <a href="vastu-tool.html?mode=plot">Plot</a>
+            <a href="vastu-tool.html?mode=room">Room</a>
           </div>
-          <div class="dbc-actions">
-            <button type="button" class="btn btn-gold btn-sm" id="dbcEnable">Enable compass</button>
-            <button type="button" class="db-pause" id="dbcManual" hidden>Use manual mode</button>
-          </div>
-          <p class="dbc-status" id="dbcStatus">Manual mode: drag the dial, move the slider, or tap a direction.</p>
-          <label class="dbc-slider"><span>Manual direction <output id="dbcSliderOut">45°</output></span>
-            <input type="range" id="dbcSlider" min="0" max="359" step="1" value="45" aria-label="Manual compass heading in degrees">
-          </label>
-          <div class="dbc-chips" id="dbcChips" role="group" aria-label="Choose a direction"></div>
-          <article class="dbc-card" id="dbcCard"></article>
-          <p class="dbc-cal">Calibrate by moving your phone in a figure-8; keep away from metal and magnets.</p>
-          <p class="dbc-secure" id="dbcSecure">Phone compass sensors work only on a secure page (HTTPS). If the sensor is unavailable or permission is declined, manual mode stays available.</p>
+          <a class="btn btn-gold" href="vastu-tool.html">Open the Vastu tool · वास्तु साधन खोलें</a>
         </div>
       </div>
     </div>
@@ -737,6 +723,7 @@ footer a{display:inline-block;padding:11px 4px}
       <div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:6px;">
         <a href="nakshatras.html" style="font-size:12px;font-weight:600;color:#c45100;text-decoration:underline;">27 Nakshatras</a>
         <a href="vastu.html" style="font-size:12px;font-weight:600;color:#c45100;text-decoration:underline;">Vastu Guide</a>
+        <a href="vastu-tool.html" style="font-size:12px;font-weight:600;color:#c45100;text-decoration:underline;">Vastu Tool</a>
         <a href="hanumat.html" style="font-size:12px;font-weight:600;color:#c45100;text-decoration:underline;">Hanumat</a>
         <a href="navagraha.html" style="font-size:12px;font-weight:600;color:#c45100;text-decoration:underline;">Navagraha</a>
         <a href="shakti-chakra.html" style="font-size:12px;font-weight:600;color:#c45100;text-decoration:underline;">Shakti Chakra</a>
@@ -828,6 +815,14 @@ footer a{display:inline-block;padding:11px 4px}
   function dirFor(h){ h = norm(h); var i = Math.floor(norm(h + 11.25) / 22.5) % 16; return DIRS[i]; }
   function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   function list(a){ return a && a.length ? esc(a.join(', ')) : ''; }
+  function roomsFor(code){
+    var sug = [], av = [];
+    DB.rooms.forEach(function(r){
+      if (r.suggested_directions.indexOf(code) >= 0) sug.push(r.name);
+      if (r.avoid_directions.indexOf(code) >= 0) av.push(r.name);
+    });
+    return {sug: sug, av: av};
+  }
 
   /* ---------- ticks ---------- */
   var g = document.getElementById('dbcTickG');
@@ -841,9 +836,13 @@ footer a{display:inline-block;padding:11px 4px}
     g.innerHTML = s;
   }
 
-  /* ---------- compass state ---------- */
+  /* ---------- compass state (full tool lives on vastu-tool.html) ---------- */
   var rotor = document.getElementById('dbcRotor');
   var dialbox = document.getElementById('dbcDialbox');
+  if (!dialbox) {
+    /* Landing now shows a teaser; keep the Vastu guide browser below. */
+  } else {
+  var dialboxReady = true;
   var degEl = document.getElementById('dbcDeg');
   var codeEl = document.getElementById('dbcCode');
   var devaEl = document.getElementById('dbcDeva');
@@ -874,15 +873,6 @@ footer a{display:inline-block;padding:11px 4px}
     b.addEventListener('click', function(){ setManual(d.center_deg, 'Direction chosen: ' + d.name + '.'); });
     chips.appendChild(b);
   });
-
-  function roomsFor(code){
-    var sug = [], av = [];
-    DB.rooms.forEach(function(r){
-      if (r.suggested_directions.indexOf(code) >= 0) sug.push(r.name);
-      if (r.avoid_directions.indexOf(code) >= 0) av.push(r.name);
-    });
-    return {sug: sug, av: av};
-  }
 
   function cardHTML(d){
     var rf = roomsFor(d.code);
@@ -1077,6 +1067,7 @@ footer a{display:inline-block;padding:11px 4px}
   }
 
   render(shown);
+  }
 
   /* ---------- guide browser ---------- */
   var q = document.getElementById('dbgQ');
